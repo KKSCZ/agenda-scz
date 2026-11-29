@@ -2,20 +2,6 @@
  "result": true,
  "data": [
   {
-   "0": "1103",
-   "id": "1103",
-   "1": "CHAPLINAZO: Viernes 27/11, 05/11/26 00:00",
-   "evento": "CHAPLINAZO: Viernes 27/11, 05/11/26 00:00",
-   "2": "documentos_erp/mod_esp/eventos/web/Sistema 002.png",
-   "path_imagen": "documentos_erp/mod_esp/eventos/web/Sistema 002.png",
-   "3": "Viernes 27/11",
-   "nombre": "Viernes 27/11",
-   "4": "2026-11-05 00:00:00",
-   "fecha": "2026-11-05 00:00:00",
-   "5": "27/11/26 21:00",
-   "fechaEvento": "27/11/26 21:00"
-  },
-  {
    "0": "1104",
    "id": "1104",
    "1": "CHAPLINAZO: S\u00e1bado 28/11, 05/11/26 00:00",
