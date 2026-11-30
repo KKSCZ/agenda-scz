@@ -16,6 +16,34 @@
    "fechaEvento": "01/12/26 21:00"
   },
   {
+   "0": "1108",
+   "id": "1108",
+   "1": "CHAPLINAZO: Viernes 04/12, 30/11/26 00:00",
+   "evento": "CHAPLINAZO: Viernes 04/12, 30/11/26 00:00",
+   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "3": "Viernes 04/12",
+   "nombre": "Viernes 04/12",
+   "4": "2026-11-30 00:00:00",
+   "fecha": "2026-11-30 00:00:00",
+   "5": "04/12/26 21:00",
+   "fechaEvento": "04/12/26 21:00"
+  },
+  {
+   "0": "1109",
+   "id": "1109",
+   "1": "CHAPLINAZO: S\u00e1bado 05/11, 30/11/26 00:00",
+   "evento": "CHAPLINAZO: S\u00e1bado 05/11, 30/11/26 00:00",
+   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "3": "S\u00e1bado 05/11",
+   "nombre": "S\u00e1bado 05/11",
+   "4": "2026-11-30 00:00:00",
+   "fecha": "2026-11-30 00:00:00",
+   "5": "05/12/26 21:00",
+   "fechaEvento": "05/12/26 21:00"
+  },
+  {
    "0": "1107",
    "id": "1107",
    "1": "Pobres Ricos: Martes 08/12, 17/11/26 00:00",
@@ -28,6 +56,62 @@
    "fecha": "2026-11-17 00:00:00",
    "5": "08/12/26 21:00",
    "fechaEvento": "08/12/26 21:00"
+  },
+  {
+   "0": "1110",
+   "id": "1110",
+   "1": "CHAPLINAZO: Viernes 11/12, 30/11/26 00:00",
+   "evento": "CHAPLINAZO: Viernes 11/12, 30/11/26 00:00",
+   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "3": "Viernes 11/12",
+   "nombre": "Viernes 11/12",
+   "4": "2026-11-30 00:00:00",
+   "fecha": "2026-11-30 00:00:00",
+   "5": "12/12/26 21:00",
+   "fechaEvento": "12/12/26 21:00"
+  },
+  {
+   "0": "1111",
+   "id": "1111",
+   "1": "CHAPLINAZO: S\u00e1bado 12/12, 30/11/26 00:00",
+   "evento": "CHAPLINAZO: S\u00e1bado 12/12, 30/11/26 00:00",
+   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "3": "S\u00e1bado 12/12",
+   "nombre": "S\u00e1bado 12/12",
+   "4": "2026-11-30 00:00:00",
+   "fecha": "2026-11-30 00:00:00",
+   "5": "12/12/26 23:59",
+   "fechaEvento": "12/12/26 23:59"
+  },
+  {
+   "0": "1112",
+   "id": "1112",
+   "1": "CHAPLINAZO: Viernes 18/12, 30/11/26 00:00",
+   "evento": "CHAPLINAZO: Viernes 18/12, 30/11/26 00:00",
+   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "3": "Viernes 18/12",
+   "nombre": "Viernes 18/12",
+   "4": "2026-11-30 00:00:00",
+   "fecha": "2026-11-30 00:00:00",
+   "5": "18/12/26 21:00",
+   "fechaEvento": "18/12/26 21:00"
+  },
+  {
+   "0": "1113",
+   "id": "1113",
+   "1": "CHAPLINAZO: S\u00e1bado 19/12, 30/11/26 00:00",
+   "evento": "CHAPLINAZO: S\u00e1bado 19/12, 30/11/26 00:00",
+   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
+   "3": "S\u00e1bado 19/12",
+   "nombre": "S\u00e1bado 19/12",
+   "4": "2026-11-30 00:00:00",
+   "fecha": "2026-11-30 00:00:00",
+   "5": "19/12/26 21:00",
+   "fechaEvento": "19/12/26 21:00"
   }
  ]
 }
