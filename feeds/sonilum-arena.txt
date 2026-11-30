@@ -5,7 +5,7 @@ Verificación de seguridad en curso
 
 Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se muestra mientras el sitio web verifica que tú no eres un bot.
 
-Ray ID: a61e010fccf6f9a7
+Ray ID: a6264ba12aa1eafa
 Rendimiento y seguridad de Cloudflare
 Privacidad
 

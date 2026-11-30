@@ -43,24 +43,6 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-Hechizo: Bienvenidos A Hexe
-Género:
- Animado
-Duración:
- 109 minutos
-Clasificación:
- 7 Años
-Director: Jason Hand, Fawn Veerasunthorn
-Actores: Tracey Ullman, Walton Goggins, Hailee Stei...
-La Nueva Focker
-Género:
- Comedia
-Duración:
- 105 minutos
-Clasificación:
- 12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
 Póra: La Maldición
 Género:
  Terror
@@ -70,30 +52,39 @@ Clasificación:
  12 Años
 Director: Fasalien, Claudia Zàrate
 Actores: Claudia Zàrate, Tomás Arredondo y Andy Rom...
-La Última Tormenta
+El Vientre del Diablo
 Género:
- Acción
+ Terror
 Duración:
- 83 minutos
+ 80 minutos
 Clasificación:
  12 Años
-Director: Taavi Vartia
-Actores: Thea Sofie Loch Næss, Nikos Koukas, Mimi R...
+Director: 
+Actores: 
+La Nueva Focker
+Género:
+ Comedia
+Duración:
+ 105 minutos
+Clasificación:
+ 12 Años
+Director: John Hamburg
+Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
+La Caja del Demonio
+Género:
+ Terror
+Duración:
+ 105 minutos
+Clasificación:
+ 12 Años
+Director: Daniel Stamm
+Actores: Carla Gugino, Lou Taylor Pucci, Katharine ...
  ver más estrenos + 
 Spider Man: Un Nuevo Dia
 El Corazón de la Bestia
 Los Juegos Del Hambre: Amanecer En La Cosecha
 Godzilla Minus Zero
  ver más trailers + 
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 29 de Diciembre de 2026
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -103,6 +94,15 @@ Clasificación:
  12 Años
 Fecha de estreno:
  17 de Diciembre de 2026
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 29 de Diciembre de 2026
 Dune: Parte 3
 Género:
  Acción
@@ -155,38 +155,18 @@ Tarija
 (Tarija) 
  CERRAR 
 Cartelera de Cine
-cómo robar un banco
-Género: Acción
-Duración: 112 minutos
-Estreno: 12 Nov 2026
-wildwood: el bosque salvaje
-Género: Animado
-Duración: 140 minutos
-Estreno: 29 Oct 2026
-clayface
-Género: Terror
-Duración: 108 minutos
-Estreno: 22 Oct 2026
-shrek
-Género: Animado
-Duración: 90 minutos
-Estreno: 
-godzilla minus zero
-Género: Acción
-Duración: 135 minutos
-Estreno: 5 Nov 2026
-yo soy rocky
-Género: Drama
-Duración: 128 minutos
-Estreno: 12 Nov 2026
-el corazón de la bestia
-Género: Acción
-Duración: 101 minutos
-Estreno: 24 Sep 2026
 el gato con sombrero
 Género: Animado
 Duración: 91 minutos
 Estreno: 5 Nov 2026
+hechizo: bienvenidos a hexe
+Género: Animado
+Duración: 109 minutos
+Estreno: 26 Nov 2026
+el corazón de la bestia
+Género: Acción
+Duración: 101 minutos
+Estreno: 24 Sep 2026
 los juegos del hambre: amanecer en la cosecha
 Género: Acción
 Duración: 150 minutos
@@ -195,14 +175,34 @@ resident evil: noche cero
 Género: Terror
 Duración: 90 minutos
 Estreno: 17 Sep 2026
-exorcismo en el tren
-Género: Terror
-Duración: 95 minutos
-Estreno: 19 Nov 2026
+godzilla minus zero
+Género: Acción
+Duración: 135 minutos
+Estreno: 5 Nov 2026
+shrek
+Género: Animado
+Duración: 90 minutos
+Estreno: 
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+cómo robar un banco
+Género: Acción
+Duración: 112 minutos
+Estreno: 12 Nov 2026
 póra: la maldición
 Género: Terror
 Duración: 65 minutos
 Estreno: 26 Nov 2026
+yo soy rocky
+Género: Drama
+Duración: 128 minutos
+Estreno: 12 Nov 2026
+exorcismo en el tren
+Género: Terror
+Duración: 95 minutos
+Estreno: 19 Nov 2026
  Previous 
  Next 
  películas   
@@ -210,15 +210,6 @@ Estreno: 26 Nov 2026
  Próximos Estrenos 
  Buscar 
 recomendados
-Spider Man: Un Nuevo Dia
-Género:
- Ciencia Ficción
-Duración:
- 145 minutos
-Clasificación:
- 12 Años
-Director: Destin Daniel Cretton
-Actores: Tramell Tillman
 Dune: Parte 3
 Género:
  Acción
@@ -228,6 +219,15 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ Por Confirmar
+Clasificación:
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
@@ -242,6 +242,15 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Director: 
+Actores: BTS
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -260,15 +269,6 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Director: 
-Actores: BTS
  Previous 
  Next 
  ver más estrenos + 

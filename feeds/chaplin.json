@@ -2,20 +2,6 @@
  "result": true,
  "data": [
   {
-   "0": "1104",
-   "id": "1104",
-   "1": "CHAPLINAZO: S\u00e1bado 28/11, 05/11/26 00:00",
-   "evento": "CHAPLINAZO: S\u00e1bado 28/11, 05/11/26 00:00",
-   "2": "documentos_erp/mod_esp/eventos/web/Sistema 002.png",
-   "path_imagen": "documentos_erp/mod_esp/eventos/web/Sistema 002.png",
-   "3": "S\u00e1bado 28/11",
-   "nombre": "S\u00e1bado 28/11",
-   "4": "2026-11-05 00:00:00",
-   "fecha": "2026-11-05 00:00:00",
-   "5": "28/11/26 21:00",
-   "fechaEvento": "28/11/26 21:00"
-  },
-  {
    "0": "1106",
    "id": "1106",
    "1": "Pobres Ricos: Martes 01/12, 17/11/26 00:00",
