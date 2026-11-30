@@ -1,12 +1,13 @@
 """Abre en un navegador (Chromium, con Playwright) las páginas que solo muestran su contenido con JavaScript,
 y guarda el texto visible, los enlaces y las respuestas JSON que la página pidió.
-- Ticketeg siempre (su portada lista los eventos en venta).
+- Ticketeg siempre (su portada lista los eventos en venta) y la cartelera del Teatro de la Selva (selvatickets.com).
 - Además, reintenta con navegador las páginas de fetch_pages.py que fallaron (las que figuran en feeds/.failed).
 Uso: python3 fetch_rendered.py   (escribe feeds/*.txt / feeds/*.json y deja en feeds/.failed solo lo que sigue fallando)"""
 import json, os, sys, urllib.parse
 
 RENDER = {
     "ticketeg": "https://ticketeg.com/#/",
+    "teatro-selva": "https://selvatickets.com/web/cartelera",
 }
 RETRY = {
     "eldeber-cultura": "https://eldeber.com.bo/cultura-y-entretenimiento",
