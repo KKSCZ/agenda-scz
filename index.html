@@ -207,6 +207,10 @@ footer b{color:#fff}
 .sig .who span{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 .sig .who b{font-family:var(--display);font-weight:800;font-size:1.05rem;color:#fff;letter-spacing:-.01em}
 @media (prefers-reduced-motion:reduce){.sig svg{transition:none}.sig:hover svg{transform:none}}
+
+/* ---- Marca Beta ---- */
+.beta{align-self:center;display:inline-block;background:var(--gold);color:#1c1a05;font-family:var(--body);font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 11px 3px;border-radius:999px;transform:translateY(-.35em)}
+.betanote{margin:14px 0 0;display:inline-block;max-width:52ch;font-size:.88rem;color:#fff;background:rgba(0,0,0,.18);border-left:3px solid var(--gold);padding:6px 10px;border-radius:0 8px 8px 0}
 </style>
 </head>
 <body>
@@ -217,8 +221,10 @@ footer b{color:#fff}
     <div class="brand">
       <span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>
       <h1>Agenda <span>SCZ</span></h1>
+      <span class="beta" title="Versión en desarrollo">Beta</span>
     </div>
     <p class="tag">Música, teatro, cine, museos, gastronomía y fiestas en Santa Cruz de la Sierra, en un solo lugar. Los próximos tres meses, día por día.</p>
+    <p class="betanote">Versión beta: la agenda está en desarrollo y algunos datos pueden cambiar. Confirme siempre en el enlace de cada evento.</p>
     <p class="stamp" id="stamp"></p>
     <div class="actions">
       <button type="button" class="btn" id="open-submit">+ Publicar un evento</button>
@@ -270,7 +276,7 @@ footer b{color:#fff}
     <p>Agenda SCZ reúne información publicada por medios, boleterías, instituciones culturales y la Alcaldía. Los datos marcados como “por confirmar” no estaban publicados en la fuente: revise el enlace antes de salir.</p>
     <p>No todos los eventos tienen venta de entradas en línea. Cuando existe, verá el botón <b>Comprar entradas</b> o <b>Entradas por WhatsApp</b>. Si no, <b>Más información</b> lleva a la fuente (noticia, página del organizador) y las entradas suelen venderse en el lugar.</p>
     <p>Fuentes de esta edición: El Deber, La Razón, Unitel, Red Uno, Asuntos Centrales, Gourmet Magazine Bolivia, Sonilum, Urubó Biergarten, Vamos Eventos, Secretaría Municipal de Cultura y Turismo, Fexpocruz, Bolivamos, Ticketeg, Multipago, Ventik, Eventbrite, Songkick, Shazam y Bolivia.com Cine.</p>
-    <p>Versión de prueba. La agenda se actualiza todas las noches a las 22:00.</p>
+    <p>Versión beta. La agenda se actualiza todas las noches a las 22:00.</p>
     <p class="sig" title="Agenda SCZ, una idea de KK">
       <svg viewBox="-34 -34 68 68" aria-hidden="true" focusable="false"><g fill="var(--pink)"><ellipse cx="0" cy="-17" rx="11" ry="16"/><ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(72)"/><ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(144)"/><ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(216)"/><ellipse cx="0" cy="-17" rx="11" ry="16" transform="rotate(288)"/></g><circle r="13" fill="var(--gold)"/><text y="4.6" text-anchor="middle" font-family="Bricolage Grotesque, Figtree, sans-serif" font-weight="800" font-size="13" letter-spacing="-.5" fill="#00532c">KK</text></svg>
       <span class="who"><span>Una agenda curada por</span><b>KK · hecha en Santa Cruz</b></span>
