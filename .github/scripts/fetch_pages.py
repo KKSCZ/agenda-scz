@@ -137,5 +137,37 @@ for name, url, pattern, n in PAGES:
     except Exception as e:
         print(f"::warning::{name}: {e}"); failed.append(name)
 
+# Teatro de la Selva: la cartelera se arma con JavaScript, así que se abre en Chrome sin pantalla
+def rendered(url):
+    import shutil, subprocess
+    chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
+    if not chrome: raise RuntimeError("no hay Chrome en el servidor")
+    out = subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--virtual-time-budget=20000",
+                          "--user-agent=" + UA, "--dump-dom", url], capture_output=True, text=True, timeout=120)
+    return out.stdout
+
+try:
+    url = "https://selvatickets.com/web/cartelera"
+    page = rendered(url)
+    text, links = to_text(page)
+    shows = sorted({h if h.startswith("http") else "https://selvatickets.com" + ("" if h.startswith("/") else "/") + h
+                    for h in links if h and not h.startswith(("#", "mailto:", "tel:", "javascript:"))})
+    if len(text) < 200: raise ValueError("página casi vacía después de cargarla")
+    save("teatro-selva", url, text + "\n\nEnlaces en la página:\n" + "\n".join(shows))
+    # Para cada función, abrir su propia página (hasta 25) y guardar su texto
+    detail = [u for u in shows if "selvatickets.com" in u and u.rstrip("/") != url and "/cartelera" not in u][:25]
+    parts = []
+    for u in detail:
+        try:
+            t, _ = to_text(rendered(u))
+            parts.append(f"===== {u}\n{t[:6000]}")
+        except Exception as e:
+            parts.append(f"===== {u}: no se pudo leer ({e})")
+    if parts:
+        with open("feeds/teatro-selva-funciones.txt", "w", encoding="utf-8") as f:
+            f.write("\n\n".join(parts) + "\n")
+except Exception as e:
+    print(f"::warning::teatro-selva: {e}"); failed.append("teatro-selva")
+
 with open("feeds/.failed", "w") as f:
     f.write(" ".join(failed))
