@@ -327,7 +327,7 @@ footer b{color:#fff}
   </div>
 </dialog>
 
-<script src="events.js"></script>
+<script>/* Carga siempre la lista de eventos más reciente (evita que el navegador muestre la de días anteriores) */ document.write('<script src="events.js?v='+Math.floor(Date.now()/6e5)+'"><\/script>');</script>
 <script>
 (function(){
   var DATA = window.SCZ_DATA || {events:[],weekly:[],venues:[],updated:""};
