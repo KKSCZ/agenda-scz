@@ -2,20 +2,6 @@
  "result": true,
  "data": [
   {
-   "0": "1106",
-   "id": "1106",
-   "1": "Pobres Ricos: Martes 01/12, 17/11/26 00:00",
-   "evento": "Pobres Ricos: Martes 01/12, 17/11/26 00:00",
-   "2": "documentos_erp/mod_esp/eventos/web/Sistema Pobres ricos OK.png",
-   "path_imagen": "documentos_erp/mod_esp/eventos/web/Sistema Pobres ricos OK.png",
-   "3": "Martes 01/12",
-   "nombre": "Martes 01/12",
-   "4": "2026-11-17 00:00:00",
-   "fecha": "2026-11-17 00:00:00",
-   "5": "01/12/26 21:00",
-   "fechaEvento": "01/12/26 21:00"
-  },
-  {
    "0": "1108",
    "id": "1108",
    "1": "CHAPLINAZO: Viernes 04/12, 30/11/26 00:00",

@@ -1,5 +1,52 @@
 {
  "success": true,
- "data": [],
- "total": 0
+ "data": [
+  {
+   "id": 86,
+   "fecha_evento": "2026-12-12T02:00:00.000Z",
+   "estado": "venta",
+   "codigo": "SL8IC9G",
+   "slug": "el-futuro-esta-duro",
+   "sala_id": 118,
+   "created_at": "2026-12-01T22:32:30.000Z",
+   "nombre": "EL FUTURO EST\u00c1 DURO",
+   "elenco": "SHOW DE MIER",
+   "descripcion": "Viernes 11 de Diciembre (Gran Estreno)<p>\u200b\ud83c\udfad\ud83d\udd25 Show de Mier: \"EL FUTURO EST\u00c1 DURO\" \u2014 \u00a1GRAN ESTRENO OFICIAL! (Viernes 11 de Dic)</p><p>\u200b\u00a1S\u00e9 parte de los primeros viajeros en el tiempo en vivir el estreno de nuestra nueva temporada! \ud83d\ude97\u26a1 Inauguramos \"EL FUTURO EST\u00c1 DURO\" con la sala encendida, energ\u00eda a mil y un espect\u00e1culo totalmente renovado con nuevos personajes que te har\u00e1n re\u00edr hasta cansarte. \ud83d\ude02\ud83d\ude4c</p><p>\u200bEl plan perfecto para cortar la semana, olvidarte del estr\u00e9s y arrancar el fin de semana como se debe con tu pareja, tus amigos o toda la rosca de la oficina. \ud83c\udf7b\ud83c\udf89</p><p>\u200b\ud83d\udcc5 Fecha: Viernes 11 de diciembre.</p><p>\u200b\u23f0 Hora del show: 21:00 hrs (puertas abiertas desde las 20:00 hrs).</p><p>\u200b\ud83d\udccd Ubicaci\u00f3n: Caf\u00e9 Concert Show de Mier (Santa Cruz de la Sierra).</p><p>\u200b\ud83d\udcb0 Tarifa: 130 Bs por persona (disponible Promo Grupango 4x3 en mesas seleccionadas).</p><p>\u200b\ud83c\udf54 Experiencia en sala: Servicio completo de picadas, platos y cocteler\u00eda directo a tu mesa.</p><p>\u200b\u26a0\ufe0f Cupos limitados (300 sillas por funci\u00f3n). Eleg\u00ed tus asientos en el mapa y recib\u00ed tus entradas digitales al instante. \ud83c\udf9f\ufe0f\u2728</p>",
+   "ciudad": "Santa Cruz",
+   "imagen": "eventos/imagen-1796164350421-938921950.jpg",
+   "imagen_cartelera": "cartelera/cartelera-1796165107333-121088563.jpg",
+   "etiqueta": "azul",
+   "sala_nombre": "MULTITEATRO",
+   "total_categorias": 3,
+   "precio_minimo": "130.00",
+   "precio_maximo": "150.00",
+   "fecha_evento_texto": "VIERNES/11/DICIEMBRE/2026",
+   "hora_evento_texto": "21:00",
+   "fecha_evento_texto_larga": "viernes, 11 de diciembre de 2026"
+  },
+  {
+   "id": 87,
+   "fecha_evento": "2026-12-13T02:00:00.000Z",
+   "estado": "venta",
+   "codigo": "GAO4BZH",
+   "slug": "el-futuro-esta-duro-2",
+   "sala_id": 119,
+   "created_at": "2026-12-01T22:37:47.000Z",
+   "nombre": "EL FUTURO EST\u00c1 DURO",
+   "elenco": "SHOW DE MIER",
+   "descripcion": "S\u00e1bado 12 de Diciembre (Segunda Funci\u00f3n de Estreno)<p>\u200b\ud83e\udd42\ud83e\udd23 Show de Mier: \"EL FUTURO EST\u00c1 DURO\" \u2014 \u00a1S\u00c1BADO DE ESTRENO! (S\u00e1bado 12 de Dic)</p><p>\u200b\u00a1La noche estrella del fin de semana se vive a puro descontrol y carcajadas en el Caf\u00e9 Concert! \ud83c\udfad\ud83d\udca5 Ven\u00ed a disfrutar la segunda funci\u00f3n de estreno de \"EL FUTURO EST\u00c1 DURO\", el nuevo espect\u00e1culo de Show de Mier con nuevos personajes que te har\u00e1n re\u00edr hasta cansarte y el mejor ambiente nocturno de Santa Cruz. \ud83d\udd25\ud83c\udfb6</p><p>\u200bJunt\u00e1 a tu grupo, pedite algo bien fr\u00edo y preparate para una noche llena de humor cruce\u00f1o en vivo. \ud83c\udf7b\ud83d\ude02</p><p>\u200b\ud83d\udcc5 Fecha: S\u00e1bado 12 de diciembre.</p><p>\u200b\u23f0 Hora del show: 21:00 hrs (puertas abiertas desde las 20:00 hrs).</p><p>\u200b\ud83d\udccd Ubicaci\u00f3n: Caf\u00e9 Concert Show de Mier (Santa Cruz de la Sierra).</p><p>\u200b\ud83d\udcb0 Tarifa: 130 Bs por persona (disponible Promo Grupango 4x3 en mesas seleccionadas).</p><p>\u200b\ud83c\udf79 Experiencia en sala: Atenci\u00f3n completa de restaurante y bar en mesa durante todo el show.</p><p>\u200b\u23f3 \u00a1Que no te lo cuenten el lunes! Seleccion\u00e1 tu ubicaci\u00f3n en el mapa y asegur\u00e1 tu mesa hoy mismo antes de que se agote la sala. \ud83d\ude80\ud83c\udf9f\ufe0f</p>",
+   "ciudad": "Santa Cruz",
+   "imagen": "eventos/imagen-1796164350421-938921950.jpg",
+   "imagen_cartelera": "cartelera/cartelera-1796165139141-540826287.jpg",
+   "etiqueta": "rosa",
+   "sala_nombre": "MULTITEATRO",
+   "total_categorias": 3,
+   "precio_minimo": "130.00",
+   "precio_maximo": "150.00",
+   "fecha_evento_texto": "SABADO/12/DICIEMBRE/2026",
+   "hora_evento_texto": "21:00",
+   "fecha_evento_texto_larga": "s\u00e1bado, 12 de diciembre de 2026"
+  }
+ ],
+ "total": 2
 }
