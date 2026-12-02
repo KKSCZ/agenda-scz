@@ -7,7 +7,10 @@ name: Carteleras
 
 on:
   schedule:
-    - cron: "47 0 * * *"   # 20:47 hora de Bolivia (00:47 UTC)
+    # GitHub suele arrancar los trabajos programados con horas de retraso, así que corre temprano
+    # y repite a las 20:47 como respaldo, para que los archivos estén listos antes de la actualización de las 22:00.
+    - cron: "13 21 * * *"  # 17:13 hora de Bolivia (21:13 UTC)
+    - cron: "47 0 * * *"   # 20:47 hora de Bolivia (00:47 UTC), respaldo
   workflow_dispatch: {}     # permite correrlo a mano desde la pestaña Actions
 
 permissions:
