@@ -43,15 +43,6 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-Póra: La Maldición
-Género:
- Terror
-Duración:
- 65 minutos
-Clasificación:
- 12 Años
-Director: Fasalien, Claudia Zàrate
-Actores: Claudia Zàrate, Tomás Arredondo y Andy Rom...
 Hechizo: Bienvenidos A Hexe
 Género:
  Animado
@@ -61,15 +52,6 @@ Clasificación:
  7 Años
 Director: Jason Hand, Fawn Veerasunthorn
 Actores: Tracey Ullman, Walton Goggins, Hailee Stei...
-La Nueva Focker
-Género:
- Comedia
-Duración:
- 105 minutos
-Clasificación:
- 12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
 La Última Tormenta
 Género:
  Acción
@@ -79,12 +61,48 @@ Clasificación:
  12 Años
 Director: Taavi Vartia
 Actores: Thea Sofie Loch Næss, Nikos Koukas, Mimi R...
+La Nueva Focker
+Género:
+ Comedia
+Duración:
+ 105 minutos
+Clasificación:
+ 12 Años
+Director: John Hamburg
+Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
+Póra: La Maldición
+Género:
+ Terror
+Duración:
+ 65 minutos
+Clasificación:
+ 12 Años
+Director: Fasalien, Claudia Zàrate
+Actores: Claudia Zàrate, Tomás Arredondo y Andy Rom...
  ver más estrenos + 
-Spider Man: Un Nuevo Dia
 El Corazón de la Bestia
 Los Juegos Del Hambre: Amanecer En La Cosecha
-Godzilla Minus Zero
+Clayface
+Spider Man: Un Nuevo Dia
  ver más trailers + 
+Noche Sin Paz 2
+Género:
+ Acción
+Duración:
+ 110 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 3 de Diciembre de 2026
+Puedes Verlo Todo
+Género:
+ Documental
+Duración:
+ 174 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 3 de Diciembre de 2026
 Quiero Tu Sexo
 Género:
  Suspenso
@@ -94,24 +112,6 @@ Clasificación:
  18 Años
 Fecha de estreno:
  10 de Diciembre de 2026
-Ratoncitos en Apuros
-Género:
- Comedia
-Duración:
- 80 minutos
-Clasificación:
- Todos
-Fecha de estreno:
- 3 de Diciembre de 2026
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Fecha de estreno:
- 25 de Diciembre de 2026
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -127,6 +127,7 @@ avengers: doomsday
 bts world tour ‘arirang’ in jakarta: live viewing
 clayface
 cómo robar un banco
+duna
 dune: parte 3
 ebenezer
 el corazón de la bestia
@@ -138,14 +139,12 @@ hechizo: bienvenidos a hexe
 la caja del demonio
 la nueva focker
 los juegos del hambre: amanecer en la cosecha
-masha y los osos
 one piece: doble aventura
 póra: la maldición
 ratoncitos en apuros
 resident evil: noche cero
 shrek
 spider man: un nuevo dia
-wildwood: el bosque salvaje
 yo soy rocky
  CERRAR 
 Elige tu ciudad
@@ -169,50 +168,50 @@ el corazón de la bestia
 Género: Acción
 Duración: 101 minutos
 Estreno: 24 Sep 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
-Estreno: 26 Nov 2026
-clayface
-Género: Terror
-Duración: 108 minutos
-Estreno: 22 Oct 2026
-póra: la maldición
-Género: Terror
-Duración: 65 minutos
-Estreno: 26 Nov 2026
-cómo robar un banco
-Género: Acción
-Duración: 112 minutos
-Estreno: 12 Nov 2026
 exorcismo en el tren
 Género: Terror
 Duración: 95 minutos
 Estreno: 19 Nov 2026
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
-la caja del demonio
-Género: Terror
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
-yo soy rocky
-Género: Drama
-Duración: 128 minutos
-Estreno: 12 Nov 2026
 shrek
 Género: Animado
 Duración: 90 minutos
 Estreno: 
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
+cómo robar un banco
+Género: Acción
+Duración: 112 minutos
+Estreno: 12 Nov 2026
+el vientre del diablo
+Género: Terror
+Duración: 80 minutos
+Estreno: 26 Nov 2026
+resident evil: noche cero
+Género: Terror
+Duración: 90 minutos
+Estreno: 17 Sep 2026
+yo soy rocky
+Género: Drama
+Duración: 128 minutos
+Estreno: 12 Nov 2026
+clayface
+Género: Terror
+Duración: 108 minutos
+Estreno: 22 Oct 2026
+la caja del demonio
+Género: Terror
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
  Previous 
  Next 
  películas   
@@ -220,24 +219,24 @@ Estreno:
  Próximos Estrenos 
  Buscar 
 recomendados
-La Nueva Focker
-Género:
- Comedia
-Duración:
- 105 minutos
-Clasificación:
- 12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
-Avengers: Doomsday
+Spider Man: Un Nuevo Dia
 Género:
  Ciencia Ficción
 Duración:
- Por Confirmar
+ 145 minutos
 Clasificación:
  12 Años
-Director: Anthony Russo,Joe Russo
-Actores: 
+Director: Destin Daniel Cretton
+Actores: Tramell Tillman
+Los Juegos Del Hambre: Amanecer En La Cosecha
+Género:
+ Acción
+Duración:
+ 150 minutos
+Clasificación:
+ 12 Años
+Director: Francis Lawrence
+Actores: Joseph Zada, Mckenna Grace, Glenn Close
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
@@ -252,24 +251,6 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
-One Piece: Doble Aventura
-Género:
- Animado
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Director: Atsuji Shimizu
-Actores: Akemi Okamura, Kappei Yamaguchi & Kazuya N...
-Dune: Parte 3
-Género:
- Acción
-Duración:
- 166 minutos
-Clasificación:
- 12 Años
-Director: Denis Villeneuve
-Actores: Isaach De Bankolé, Robert Pattinson, Timot...
 Noche Sin Paz 2
 Género:
  Acción
@@ -279,6 +260,24 @@ Clasificación:
  12 Años
 Director: Tommy Wirkola
 Actores: Kristen Bell, David Harbour, Daniela Melch...
+Dune: Parte 3
+Género:
+ Acción
+Duración:
+ 166 minutos
+Clasificación:
+ 12 Años
+Director: Denis Villeneuve
+Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Quiero Tu Sexo
+Género:
+ Suspenso
+Duración:
+ 90 minutos
+Clasificación:
+ 18 Años
+Director: Gregg Araki
+Actores: Mason Gooding, Cooper Hoffman, Daveed Digg...
  Previous 
  Next 
  ver más estrenos + 
