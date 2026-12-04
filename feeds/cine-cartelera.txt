@@ -52,24 +52,6 @@ Clasificación:
  12 Años
 Director: Nathan Fielder, Lance Oppenheim
 Actores: Elizabeth Holmes, Nathan Fielder, Billy Ev...
-Noche Sin Paz 2
-Género:
- Acción
-Duración:
- 110 minutos
-Clasificación:
- 12 Años
-Director: Tommy Wirkola
-Actores: Kristen Bell, David Harbour, Daniela Melch...
-One Piece: Doble Aventura
-Género:
- Animado
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Director: Atsuji Shimizu
-Actores: Akemi Okamura, Kappei Yamaguchi & Kazuya N...
 Ratoncitos en Apuros
 Género:
  Comedia
@@ -79,21 +61,39 @@ Clasificación:
  Todos
 Director: Henrik Martin Dahlsbakken
 Actores: Pål Sverre Hagen, Sara Khorami, Vegard Str...
+Simón: El Gato Testarudo
+Género:
+ Drama
+Duración:
+ 90 minutos
+Clasificación:
+ 12 Años
+Director: Xavier Chávez
+Actores: Jaime Bonelli, Poén Alarcón, Walter Donado...
+Noche Sin Paz 2
+Género:
+ Acción
+Duración:
+ 110 minutos
+Clasificación:
+ 12 Años
+Director: Tommy Wirkola
+Actores: Kristen Bell, David Harbour, Daniela Melch...
  ver más estrenos + 
 Los Juegos Del Hambre: Amanecer En La Cosecha
 La Nueva Focker
 Spider Man: Un Nuevo Dia
 Godzilla Minus Zero
  ver más trailers + 
-Dune: Parte 3
+La Psicópata
 Género:
- Acción
+ Terror
 Duración:
- 166 minutos
+ 82 minutos
 Clasificación:
- 12 Años
+ 18 Años
 Fecha de estreno:
- 17 de Diciembre de 2026
+ 10 de Diciembre de 2026
 Quiero Tu Sexo
 Género:
  Suspenso
@@ -103,6 +103,15 @@ Clasificación:
  18 Años
 Fecha de estreno:
  10 de Diciembre de 2026
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ Por Confirmar
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 17 de Diciembre de 2026
 BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
 Género:
  Musical
@@ -112,15 +121,6 @@ Clasificación:
  12 Años
 Fecha de estreno:
  29 de Diciembre de 2026
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Fecha de estreno:
- 25 de Diciembre de 2026
  ver más estrenos + 
 Elige la película
 avengers: doomsday
@@ -160,54 +160,54 @@ Tarija
 (Tarija) 
  CERRAR 
 Cartelera de Cine
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
-Estreno: 26 Nov 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
-la caja del demonio
-Género: Terror
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
-duna
-Género: Ciencia Ficción
-Duración: 155 min.
-Estreno: 21 Oct 2021
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
-one piece: doble aventura
-Género: Animado
-Duración: 126 minutos
-Estreno: 3 Dic 2026
-yo soy rocky
-Género: Drama
-Duración: 128 minutos
-Estreno: 12 Nov 2026
-exorcismo en el tren
-Género: Terror
-Duración: 95 minutos
-Estreno: 19 Nov 2026
-los juegos del hambre: amanecer en la cosecha
-Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
 shrek
 Género: Animado
 Duración: 90 minutos
 Estreno: 
+duna
+Género: Ciencia Ficción
+Duración: 155 min.
+Estreno: 21 Oct 2021
+one piece: doble aventura
+Género: Animado
+Duración: 126 minutos
+Estreno: 3 Dic 2026
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
+godzilla minus zero
+Género: Acción
+Duración: 135 minutos
+Estreno: 5 Nov 2026
+exorcismo en el tren
+Género: Terror
+Duración: 95 minutos
+Estreno: 19 Nov 2026
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+yo soy rocky
+Género: Drama
+Duración: 128 minutos
+Estreno: 12 Nov 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
  Previous 
  Next 
  películas   
@@ -247,24 +247,6 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Director: 
-Actores: BTS
-La Psicópata
-Género:
- Terror
-Duración:
- 82 minutos
-Clasificación:
- 18 Años
-Director: Zachary Wigon
-Actores: Maika Monroe, Thomasin McKenzie, Jacobi Ju...
 Dune: Parte 3
 Género:
  Acción
@@ -274,6 +256,24 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Quiero Tu Sexo
+Género:
+ Suspenso
+Duración:
+ 90 minutos
+Clasificación:
+ 18 Años
+Director: Gregg Araki
+Actores: Mason Gooding, Cooper Hoffman, Daveed Digg...
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Jake Kasdan
+Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
  Previous 
  Next 
  ver más estrenos + 
