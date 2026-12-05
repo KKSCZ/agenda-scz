@@ -2,20 +2,6 @@
  "result": true,
  "data": [
   {
-   "0": "1108",
-   "id": "1108",
-   "1": "CHAPLINAZO: Viernes 04/12, 30/11/26 00:00",
-   "evento": "CHAPLINAZO: Viernes 04/12, 30/11/26 00:00",
-   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
-   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
-   "3": "Viernes 04/12",
-   "nombre": "Viernes 04/12",
-   "4": "2026-11-30 00:00:00",
-   "fecha": "2026-11-30 00:00:00",
-   "5": "04/12/26 21:00",
-   "fechaEvento": "04/12/26 21:00"
-  },
-  {
    "0": "1109",
    "id": "1109",
    "1": "CHAPLINAZO: S\u00e1bado 05/11, 30/11/26 00:00",
