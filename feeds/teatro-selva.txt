@@ -22,13 +22,14 @@ CATEGORÍA
 Todos 1
 Teatro 1
 CUÁNDO
-Todas las fechas 2
+Todas las fechas 1
 Este fin de semana 0
-diciembre de 2026 2
-1 eventos · 2 fechas
+diciembre de 2026 1
+1 eventos · 1 fechas
 Cartelera
 Agenda
 TEATRO
+ÚLTIMAS ENTRADAS
 Las Mil y Una Noches
 
 Sherezade cuenta historias para salvar su vida, y termina desarmando a un tirano.
@@ -37,10 +38,9 @@ Brújula Teatro · 90 min
 
 Más información
 →
-sáb, 5 dic · 18:00 · Comprar entradas
-dom, 6 dic · 18:00 · Comprar entradas
+dom, 6 dic · 18:00 · Quedan 20 entradas
 Bus Bs 30.00
-Pedido anticipado −10%
+Café & Bar
 Desde
 Bs 85
 Comprar entradas
@@ -78,9 +78,8 @@ Enlaces encontrados:
 - ARTISTAS | https://selvatickets.com/web/artistas
 - NOSOTROS | https://selvatickets.com/web/nosotros
 - CONTACTO | https://selvatickets.com/web/contacto
-- TEATRO Las Mil y Una Noches Sherezade cuenta historias para salvar su vida, y termina desarmando a un tirano. Brújula Teatro · 90 min Más información → | https://selvatickets.com/web/obra/las-mil-y-una-noches
-- sáb, 5 dic · 18:00 · Comprar entradas | https://selvatickets.com/?showId=a37573aa-cbb4-4990-842d-0c53d4e3948e
-- dom, 6 dic · 18:00 · Comprar entradas | https://selvatickets.com/?showId=17f1dbbe-2cef-407e-a4ae-969220b02877
+- TEATRO ÚLTIMAS ENTRADAS Las Mil y Una Noches Sherezade cuenta historias para salvar su vida, y termina desarmando a un tirano. Brújula Teatro · 90 min Más información → | https://selvatickets.com/web/obra/las-mil-y-una-noches
+- dom, 6 dic · 18:00 · Quedan 20 entradas | https://selvatickets.com/?showId=17f1dbbe-2cef-407e-a4ae-969220b02877
 - Política de Privacidad | https://selvatickets.com/privacy
 - Eliminar mis datos | https://selvatickets.com/data-deletion
 

@@ -2,20 +2,6 @@
  "result": true,
  "data": [
   {
-   "0": "1109",
-   "id": "1109",
-   "1": "CHAPLINAZO: S\u00e1bado 05/11, 30/11/26 00:00",
-   "evento": "CHAPLINAZO: S\u00e1bado 05/11, 30/11/26 00:00",
-   "2": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
-   "path_imagen": "documentos_erp/mod_esp/eventos/web/Ok Sistema Chaplinazo.png",
-   "3": "S\u00e1bado 05/11",
-   "nombre": "S\u00e1bado 05/11",
-   "4": "2026-11-30 00:00:00",
-   "fecha": "2026-11-30 00:00:00",
-   "5": "05/12/26 21:00",
-   "fechaEvento": "05/12/26 21:00"
-  },
-  {
    "0": "1107",
    "id": "1107",
    "1": "Pobres Ricos: Martes 08/12, 17/11/26 00:00",

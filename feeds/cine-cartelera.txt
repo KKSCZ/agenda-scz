@@ -43,33 +43,6 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-One Piece: Doble Aventura
-Género:
- Animado
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Director: Atsuji Shimizu
-Actores: Akemi Okamura, Kappei Yamaguchi & Kazuya N...
-Noche Sin Paz 2
-Género:
- Acción
-Duración:
- 110 minutos
-Clasificación:
- 12 Años
-Director: Tommy Wirkola
-Actores: Kristen Bell, David Harbour, Daniela Melch...
-Simón: El Gato Testarudo
-Género:
- Drama
-Duración:
- 90 minutos
-Clasificación:
- 12 Años
-Director: Xavier Chávez
-Actores: Jaime Bonelli, Poén Alarcón, Walter Donado...
 Ratoncitos en Apuros
 Género:
  Comedia
@@ -79,39 +52,48 @@ Clasificación:
  Todos
 Director: Henrik Martin Dahlsbakken
 Actores: Pål Sverre Hagen, Sara Khorami, Vegard Str...
+Puedes Verlo Todo
+Género:
+ Documental
+Duración:
+ 174 minutos
+Clasificación:
+ 12 Años
+Director: Nathan Fielder, Lance Oppenheim
+Actores: Elizabeth Holmes, Nathan Fielder, Billy Ev...
+One Piece: Doble Aventura
+Género:
+ Animado
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Atsuji Shimizu
+Actores: Akemi Okamura, Kappei Yamaguchi & Kazuya N...
+Simón: El Gato Testarudo
+Género:
+ Drama
+Duración:
+ 90 minutos
+Clasificación:
+ 12 Años
+Director: Xavier Chávez
+Actores: Jaime Bonelli, Poén Alarcón, Walter Donado...
  ver más estrenos + 
 Los Juegos Del Hambre: Amanecer En La Cosecha
 La Nueva Focker
 Spider Man: Un Nuevo Dia
 Godzilla Minus Zero
  ver más trailers + 
-Avengers: Doomsday
+Dune: Parte 3
 Género:
- Ciencia Ficción
+ Acción
 Duración:
- Por Confirmar
+ 166 minutos
 Clasificación:
  12 Años
 Fecha de estreno:
  17 de Diciembre de 2026
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Fecha de estreno:
- 25 de Diciembre de 2026
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 29 de Diciembre de 2026
 Quiero Tu Sexo
 Género:
  Suspenso
@@ -121,6 +103,24 @@ Clasificación:
  18 Años
 Fecha de estreno:
  10 de Diciembre de 2026
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 29 de Diciembre de 2026
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Fecha de estreno:
+ 25 de Diciembre de 2026
  ver más estrenos + 
 Elige la película
 avengers: doomsday
@@ -160,54 +160,54 @@ Tarija
 (Tarija) 
  CERRAR 
 Cartelera de Cine
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
-duna
-Género: Ciencia Ficción
-Duración: 155 min.
-Estreno: 21 Oct 2021
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-exorcismo en el tren
-Género: Terror
-Duración: 95 minutos
-Estreno: 19 Nov 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
 Estreno: 3 Dic 2026
-la caja del demonio
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
+duna
+Género: Ciencia Ficción
+Duración: 155 min.
+Estreno: 21 Oct 2021
+el vientre del diablo
 Género: Terror
-Duración: 105 minutos
+Duración: 80 minutos
 Estreno: 26 Nov 2026
 hechizo: bienvenidos a hexe
 Género: Animado
 Duración: 109 minutos
 Estreno: 26 Nov 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
 Estreno: 26 Nov 2026
-one piece: doble aventura
-Género: Animado
-Duración: 126 minutos
+simón: el gato testarudo
+Género: Drama
+Duración: 90 minutos
 Estreno: 3 Dic 2026
-godzilla minus zero
-Género: Acción
-Duración: 135 minutos
-Estreno: 5 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
+la caja del demonio
+Género: Terror
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+exorcismo en el tren
+Género: Terror
+Duración: 95 minutos
+Estreno: 19 Nov 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
  Previous 
  Next 
  películas   
@@ -215,6 +215,15 @@ Estreno: 5 Nov 2026
  Próximos Estrenos 
  Buscar 
 recomendados
+La Nueva Focker
+Género:
+ Comedia
+Duración:
+ 105 minutos
+Clasificación:
+ 12 Años
+Director: John Hamburg
+Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -224,15 +233,6 @@ Clasificación:
  12 Años
 Director: Anthony Russo,Joe Russo
 Actores: 
-Spider Man: Un Nuevo Dia
-Género:
- Ciencia Ficción
-Duración:
- 145 minutos
-Clasificación:
- 12 Años
-Director: Destin Daniel Cretton
-Actores: Tramell Tillman
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
@@ -265,15 +265,15 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Quiero Tu Sexo
 Género:
- Musical
+ Suspenso
 Duración:
- 195 minutos
+ 90 minutos
 Clasificación:
- 12 Años
-Director: 
-Actores: BTS
+ 18 Años
+Director: Gregg Araki
+Actores: Mason Gooding, Cooper Hoffman, Daveed Digg...
  Previous 
  Next 
  ver más estrenos + 

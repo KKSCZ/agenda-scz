@@ -29,27 +29,15 @@
     "busPrice": "30.00",
     "hasCafe": true,
     "freeChildAgeLimit": null,
-    "status": "on_sale",
+    "status": "few_left",
     "performances": [
-     {
-      "showId": "a37573aa-cbb4-4990-842d-0c53d4e3948e",
-      "date": "2026-12-05",
-      "startTime": "18:00",
-      "capacity": 415,
-      "remaining": 92,
-      "status": "on_sale",
-      "hasViolence": false,
-      "hasAdultLanguage": false,
-      "childAgeLimit": null,
-      "childTicketPrice": null
-     },
      {
       "showId": "17f1dbbe-2cef-407e-a4ae-969220b02877",
       "date": "2026-12-06",
       "startTime": "18:00",
       "capacity": 415,
-      "remaining": 165,
-      "status": "on_sale",
+      "remaining": 20,
+      "status": "few_left",
       "hasViolence": false,
       "hasAdultLanguage": false,
       "childAgeLimit": null,
@@ -57,7 +45,7 @@
      }
     ],
     "preorderDiscountPercent": 10,
-    "preorderState": "discounted"
+    "preorderState": "open"
    }
   ]
  }
