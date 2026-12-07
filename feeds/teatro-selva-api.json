@@ -27,7 +27,7 @@
     "priceFrom": 85,
     "hasBus": true,
     "busPrice": "30.00",
-    "hasCafe": true,
+    "hasCafe": false,
     "freeChildAgeLimit": null,
     "status": "few_left",
     "performances": [
@@ -36,7 +36,7 @@
       "date": "2026-12-06",
       "startTime": "18:00",
       "capacity": 415,
-      "remaining": 20,
+      "remaining": 1,
       "status": "few_left",
       "hasViolence": false,
       "hasAdultLanguage": false,
@@ -45,7 +45,7 @@
      }
     ],
     "preorderDiscountPercent": 10,
-    "preorderState": "open"
+    "preorderState": "closed"
    }
   ]
  }
