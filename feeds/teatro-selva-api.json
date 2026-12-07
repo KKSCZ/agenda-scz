@@ -8,45 +8,5 @@
    "showHito": true,
    "preorderDiscountPercent": 10
   }
- },
- {
-  "url": "https://selvatickets.com/api/web/cartelera",
-  "body": [
-   {
-    "id": "68b45f30-3557-4bfb-9943-e7e23d4e5ebc",
-    "slug": "las-mil-y-una-noches",
-    "title": "Las Mil y Una Noches",
-    "category": "theater",
-    "hook": "Sherezade cuenta historias para salvar su vida, y termina desarmando a un tirano.",
-    "posterUrl": "/objects/production-artwork/00e620d9-fbf2-4a74-8d30-96d88506214f",
-    "companyName": "Brújula Teatro",
-    "durationMinutes": 90,
-    "minAgeRecommended": 5,
-    "hasViolence": false,
-    "hasAdultLanguage": false,
-    "priceFrom": 85,
-    "hasBus": true,
-    "busPrice": "30.00",
-    "hasCafe": false,
-    "freeChildAgeLimit": null,
-    "status": "few_left",
-    "performances": [
-     {
-      "showId": "17f1dbbe-2cef-407e-a4ae-969220b02877",
-      "date": "2026-12-06",
-      "startTime": "18:00",
-      "capacity": 415,
-      "remaining": 1,
-      "status": "few_left",
-      "hasViolence": false,
-      "hasAdultLanguage": false,
-      "childAgeLimit": null,
-      "childTicketPrice": null
-     }
-    ],
-    "preorderDiscountPercent": 10,
-    "preorderState": "closed"
-   }
-  ]
  }
 ]
