@@ -8,6 +8,8 @@ import json, os, sys, urllib.parse
 RENDER = {
     "ticketeg": "https://ticketeg.com/#/",
     "teatro-selva": "https://selvatickets.com/web/cartelera",
+    "cultura-municipal": "https://culturayturismo.gmsantacruz.gob.bo/eventos",
+    "meraki": "https://www.passline.com/sitio/meraki-teatro-bar",
 }
 RETRY = {
     "eldeber-cultura": "https://eldeber.com.bo/cultura-y-entretenimiento",

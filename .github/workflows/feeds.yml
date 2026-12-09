@@ -1,7 +1,7 @@
 # Descarga cada noche las carteleras en línea de Show de Mier y Chaplin Show,
 # los estrenos de cine de Bolivia.com, las publicaciones recientes de Gourmet Magazine Bolivia,
 # la sección de cultura de El Deber, las listas de Bolivamos, las salas Sonilum (Vamos Eventos)
-# la portada de Ticketeg y la cartelera del Teatro de la Selva (abiertas con navegador), y las guarda en feeds/, para que la actualización nocturna de Agenda SCZ (22:00)
+# la portada de Ticketeg, la cartelera del Teatro de la Selva, la agenda de la Secretaría Municipal de Cultura y la de Meraki en Passline (abiertas con navegador), y las guarda en feeds/, para que la actualización nocturna de Agenda SCZ (22:00)
 # las lea desde aquí sin tener que entrar a esos sitios.
 name: Carteleras
 
@@ -63,7 +63,7 @@ jobs:
           now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-4))).isoformat(timespec="minutes")
           for n in ("showdemier", "chaplin", "cine-estrenos", "cine-cartelera", "gourmet",
                     "eldeber-cultura", "bolivamos-nuevos", "bolivamos-finde", "bolivamos-musica", "bolivamos-cultura",
-                    "sonilum-plaza", "sonilum-arena", "ticketeg", "teatro-selva"):
+                    "sonilum-plaza", "sonilum-arena", "ticketeg", "teatro-selva", "cultura-municipal", "meraki"):
               e = st.get(n, {})
               e["last_try"] = now
               e["ok"] = n not in failed
