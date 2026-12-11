@@ -43,15 +43,15 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-La Psicópata
+Dune 2
 Género:
- Terror
+ Ciencia Ficción
 Duración:
- 82 minutos
+ 166 minutos 
 Clasificación:
- 18 Años
-Director: Zachary Wigon
-Actores: Maika Monroe, Thomasin McKenzie, Jacobi Ju...
+ 12 Años
+Director: Denis Villeneuve
+Actores: Rebecca Ferguson, Christopher Walken, Step...
 Realmente amor
 Género:
  Comedia
@@ -61,6 +61,15 @@ Clasificación:
  12 Años
 Director: Richard Curtis
 Actores: Colin Firth, Laura Linney
+La Psicópata
+Género:
+ Terror
+Duración:
+ 82 minutos
+Clasificación:
+ 18 Años
+Director: Zachary Wigon
+Actores: Maika Monroe, Thomasin McKenzie, Jacobi Ju...
 Quiero Tu Sexo
 Género:
  Suspenso
@@ -72,37 +81,10 @@ Director: Gregg Araki
 Actores: Mason Gooding, Cooper Hoffman, Daveed Digg...
  ver más estrenos + 
 Los Juegos Del Hambre: Amanecer En La Cosecha
-Spider Man: Un Nuevo Dia
 La Nueva Focker
+Spider Man: Un Nuevo Dia
 Godzilla Minus Zero
  ver más trailers + 
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 29 de Diciembre de 2026
-Dune: Parte 3
-Género:
- Acción
-Duración:
- 166 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 17 de Diciembre de 2026
-Avengers: Doomsday
-Género:
- Ciencia Ficción
-Duración:
- Por Confirmar
-Clasificación:
- 12 Años
-Fecha de estreno:
- 17 de Diciembre de 2026
 Jumanji: En el Mundo Real
 Género:
  Aventura
@@ -112,11 +94,40 @@ Clasificación:
  7 Años
 Fecha de estreno:
  25 de Diciembre de 2026
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ Por Confirmar
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 17 de Diciembre de 2026
+Dune: Parte 3
+Género:
+ Acción
+Duración:
+ 166 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 17 de Diciembre de 2026
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 29 de Diciembre de 2026
  ver más estrenos + 
 Elige la película
+aniquilación
 avengers: doomsday
 bts world tour ‘arirang’ in jakarta: live viewing
 duna
+dune 2
 dune: parte 3
 ebenezer
 el gato con sombrero
@@ -130,6 +141,7 @@ realmente amor
 shrek
 simón: el gato testarudo
 spider man: un nuevo dia
+una amistad gigante
 yo soy rocky
  CERRAR 
 Elige tu ciudad
@@ -149,54 +161,54 @@ Tarija
 (Tarija) 
  CERRAR 
 Cartelera de Cine
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-yo soy rocky
-Género: Drama
-Duración: 128 minutos
-Estreno: 12 Nov 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
 realmente amor
 Género: Comedia
 Duración: 135 minutos
 Estreno: 10 Dic 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
-Estreno: 26 Nov 2026
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
-godzilla minus zero
-Género: Acción
-Duración: 135 minutos
-Estreno: 5 Nov 2026
-los juegos del hambre: amanecer en la cosecha
-Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
-duna
-Género: Ciencia Ficción
-Duración: 155 min.
-Estreno: 21 Oct 2021
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
 Estreno: 3 Dic 2026
+godzilla minus zero
+Género: Acción
+Duración: 135 minutos
+Estreno: 5 Nov 2026
+una amistad gigante
+Género: Aventura
+Duración: 103 minutos
+Estreno: 
+simón: el gato testarudo
+Género: Drama
+Duración: 90 minutos
+Estreno: 3 Dic 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
+el vientre del diablo
+Género: Terror
+Duración: 80 minutos
+Estreno: 26 Nov 2026
+dune 2
+Género: Ciencia Ficción
+Duración: 166 minutos 
+Estreno: 11 Dic 2026
+duna
+Género: Ciencia Ficción
+Duración: 155 min.
+Estreno: 21 Oct 2021
+hechizo: bienvenidos a hexe
+Género: Animado
+Duración: 109 minutos
+Estreno: 26 Nov 2026
+aniquilación
+Género: Acción
+Duración: 92 minutos
+Estreno: 22 Oct 2026
+yo soy rocky
+Género: Drama
+Duración: 128 minutos
+Estreno: 12 Nov 2026
  Previous 
  Next 
  películas   
@@ -236,15 +248,6 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Director: Jake Kasdan
-Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
 Dune: Parte 3
 Género:
  Acción
@@ -254,6 +257,15 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Jake Kasdan
+Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
 BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
 Género:
  Musical
