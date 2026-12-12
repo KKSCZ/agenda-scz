@@ -2,29 +2,6 @@
  "success": true,
  "data": [
   {
-   "id": 86,
-   "fecha_evento": "2026-12-12T02:00:00.000Z",
-   "estado": "venta",
-   "codigo": "SL8IC9G",
-   "slug": "el-futuro-esta-duro",
-   "sala_id": 118,
-   "created_at": "2026-12-01T22:32:30.000Z",
-   "nombre": "EL FUTURO EST\u00c1 DURO",
-   "elenco": "SHOW DE MIER",
-   "descripcion": "Viernes 11 de Diciembre (Gran Estreno)<p>\u200b\ud83c\udfad\ud83d\udd25 Show de Mier: \"EL FUTURO EST\u00c1 DURO\" \u2014 \u00a1GRAN ESTRENO OFICIAL! (Viernes 11 de Dic)</p><p>\u200b\u00a1S\u00e9 parte de los primeros viajeros en el tiempo en vivir el estreno de nuestra nueva temporada! \ud83d\ude97\u26a1 Inauguramos \"EL FUTURO EST\u00c1 DURO\" con la sala encendida, energ\u00eda a mil y un espect\u00e1culo totalmente renovado con nuevos personajes que te har\u00e1n re\u00edr hasta cansarte. \ud83d\ude02\ud83d\ude4c</p><p>\u200bEl plan perfecto para cortar la semana, olvidarte del estr\u00e9s y arrancar el fin de semana como se debe con tu pareja, tus amigos o toda la rosca de la oficina. \ud83c\udf7b\ud83c\udf89</p><p>\u200b\ud83d\udcc5 Fecha: Viernes 11 de diciembre.</p><p>\u200b\u23f0 Hora del show: 21:00 hrs (puertas abiertas desde las 20:00 hrs).</p><p>\u200b\ud83d\udccd Ubicaci\u00f3n: Caf\u00e9 Concert Show de Mier (Santa Cruz de la Sierra).</p><p>\u200b\ud83d\udcb0 Tarifa: 130 Bs por persona (disponible Promo Grupango 4x3 en mesas seleccionadas).</p><p>\u200b\ud83c\udf54 Experiencia en sala: Servicio completo de picadas, platos y cocteler\u00eda directo a tu mesa.</p><p>\u200b\u26a0\ufe0f Cupos limitados (300 sillas por funci\u00f3n). Eleg\u00ed tus asientos en el mapa y recib\u00ed tus entradas digitales al instante. \ud83c\udf9f\ufe0f\u2728</p>",
-   "ciudad": "Santa Cruz",
-   "imagen": "eventos/imagen-1796164350421-938921950.jpg",
-   "imagen_cartelera": "cartelera/cartelera-1796165107333-121088563.jpg",
-   "etiqueta": "azul",
-   "sala_nombre": "MULTITEATRO",
-   "total_categorias": 3,
-   "precio_minimo": "130.00",
-   "precio_maximo": "150.00",
-   "fecha_evento_texto": "VIERNES/11/DICIEMBRE/2026",
-   "hora_evento_texto": "21:00",
-   "fecha_evento_texto_larga": "viernes, 11 de diciembre de 2026"
-  },
-  {
    "id": 87,
    "fecha_evento": "2026-12-13T02:00:00.000Z",
    "estado": "venta",
@@ -94,5 +71,5 @@
    "fecha_evento_texto_larga": "s\u00e1bado, 19 de diciembre de 2026"
   }
  ],
- "total": 4
+ "total": 3
 }
