@@ -4,7 +4,7 @@
   {
    "id": 88,
    "fecha_evento": "2026-12-19T02:00:00.000Z",
-   "estado": "detenido",
+   "estado": "venta",
    "codigo": "8CRGIYO",
    "slug": "el-futuro-esta-duro-3",
    "sala_id": 120,
@@ -27,7 +27,7 @@
   {
    "id": 89,
    "fecha_evento": "2026-12-20T02:00:00.000Z",
-   "estado": "detenido",
+   "estado": "venta",
    "codigo": "2PCQKD4",
    "slug": "el-futuro-esta-duro-4",
    "sala_id": 121,
