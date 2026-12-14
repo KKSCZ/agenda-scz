@@ -2,20 +2,6 @@
  "result": true,
  "data": [
   {
-   "0": "1114",
-   "id": "1114",
-   "1": "Pobres Ricos: Lunes 14/12, 07/12/26 00:00",
-   "evento": "Pobres Ricos: Lunes 14/12, 07/12/26 00:00",
-   "2": "documentos_erp/mod_esp/eventos/web/Joven Sistema ok.png",
-   "path_imagen": "documentos_erp/mod_esp/eventos/web/Joven Sistema ok.png",
-   "3": "Lunes 14/12",
-   "nombre": "Lunes 14/12",
-   "4": "2026-12-07 00:00:00",
-   "fecha": "2026-12-07 00:00:00",
-   "5": "14/12/26 21:00",
-   "fechaEvento": "14/12/26 21:00"
-  },
-  {
    "0": "1112",
    "id": "1112",
    "1": "CHAPLINAZO: Viernes 18/12, 30/11/26 00:00",
