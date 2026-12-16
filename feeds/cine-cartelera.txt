@@ -43,6 +43,15 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
+Quiero Tu Sexo
+Género:
+ Suspenso
+Duración:
+ 90 minutos
+Clasificación:
+ 18 Años
+Director: Gregg Araki
+Actores: Mason Gooding, Cooper Hoffman, Daveed Digg...
 Dune 2
 Género:
  Ciencia Ficción
@@ -61,39 +70,12 @@ Clasificación:
  18 Años
 Director: Zachary Wigon
 Actores: Maika Monroe, Thomasin McKenzie, Jacobi Ju...
-Quiero Tu Sexo
-Género:
- Suspenso
-Duración:
- 90 minutos
-Clasificación:
- 18 Años
-Director: Gregg Araki
-Actores: Mason Gooding, Cooper Hoffman, Daveed Digg...
  ver más estrenos + 
 Los Juegos Del Hambre: Amanecer En La Cosecha
 La Nueva Focker
 Spider Man: Un Nuevo Dia
 Godzilla Minus Zero
  ver más trailers + 
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 29 de Diciembre de 2026
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Fecha de estreno:
- 25 de Diciembre de 2026
 Dune: Parte 3
 Género:
  Acción
@@ -103,6 +85,24 @@ Clasificación:
  12 Años
 Fecha de estreno:
  17 de Diciembre de 2026
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Fecha de estreno:
+ 25 de Diciembre de 2026
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 29 de Diciembre de 2026
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -155,50 +155,50 @@ hechizo: bienvenidos a hexe
 Género: Animado
 Duración: 109 minutos
 Estreno: 26 Nov 2026
-yo soy rocky
-Género: Drama
-Duración: 128 minutos
-Estreno: 12 Nov 2026
 una amistad gigante
 Género: Aventura
 Duración: 103 minutos
 Estreno: 
-aniquilación
+dune: parte 3
 Género: Acción
-Duración: 92 minutos
-Estreno: 22 Oct 2026
-simón: el gato testarudo
+Duración: 166 minutos
+Estreno: 17 Dic 2026
+yo soy rocky
 Género: Drama
-Duración: 90 minutos
-Estreno: 3 Dic 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
-dune 2
-Género: Ciencia Ficción
-Duración: 166 minutos 
-Estreno: 11 Dic 2026
-los juegos del hambre: amanecer en la cosecha
-Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
+Duración: 128 minutos
+Estreno: 12 Nov 2026
 avengers: doomsday
 Género: Ciencia Ficción
 Duración: Por Confirmar
 Estreno: 17 Dic 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
 Estreno: 26 Nov 2026
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
 Estreno: 3 Dic 2026
+dune 2
+Género: Ciencia Ficción
+Duración: 166 minutos 
+Estreno: 11 Dic 2026
+realmente amor
+Género: Comedia
+Duración: 135 minutos
+Estreno: 10 Dic 2026
+simón: el gato testarudo
+Género: Drama
+Duración: 90 minutos
+Estreno: 3 Dic 2026
+godzilla minus zero
+Género: Acción
+Duración: 135 minutos
+Estreno: 5 Nov 2026
  Previous 
  Next 
  películas   
@@ -206,15 +206,6 @@ Estreno: 3 Dic 2026
  Próximos Estrenos 
  Buscar 
 recomendados
-La Nueva Focker
-Género:
- Comedia
-Duración:
- 105 minutos
-Clasificación:
- 12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -224,6 +215,15 @@ Clasificación:
  12 Años
 Director: Anthony Russo,Joe Russo
 Actores: 
+Los Juegos Del Hambre: Amanecer En La Cosecha
+Género:
+ Acción
+Duración:
+ 150 minutos
+Clasificación:
+ 12 Años
+Director: Francis Lawrence
+Actores: Joseph Zada, Mckenna Grace, Glenn Close
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
@@ -238,6 +238,15 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Jake Kasdan
+Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
 BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
 Género:
  Musical
@@ -256,15 +265,6 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
-Avengers: Doomsday
-Género:
- Ciencia Ficción
-Duración:
- Por Confirmar
-Clasificación:
- 12 Años
-Director: Anthony Russo,Joe Russo
-Actores: 
  Previous 
  Next 
  ver más estrenos + 
