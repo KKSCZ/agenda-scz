@@ -23,7 +23,7 @@ GratuitoPagadoAporte voluntarioInvitaciónInscripción previa
 TIPO DE PÚBLICO
 Todo públicoPúblico familiarNiñosJóvenesAdultosAdultos mayores
 
-17 eventos encontradas
+14 eventos encontradas
 
 Diciembre
 Gratuita
@@ -51,35 +51,14 @@ EXPOSICIÓN DE ARTE
 Exposición: RESCATE TIPOGRAFICO
 5 de diciembre — 31 de diciembre
 Museo de Arte Contemporáneo (MAC)
-Gratuita
-EVENTO
-Ruta de Vino en Vino
-
-Francisco Roig Justiniano
-
-18 de diciembre, 17:00
-Museo de Arte Contemporáneo (MAC)
 Pagada
 DANZA
 Interfaces ´26 “Lo que dejamos, lo que llevamos” – Muestra Anual de Danza
 
 Diego Jorge Guantay
 
-18 de diciembre, 19:00
+19 de diciembre, 19:00
 Teatro Villa 1ro de Mayo
-Gratuita
-MÚSICA
-Recital "Es Navidad"
-18 de diciembre, 19:00
-Museo de la Ciudad Altillo Beni
-Pagada
-CONCIERTO
-Concierto Estudiantil
-
-NOTARTE
-
-18 de diciembre, 19:00
-Teatro Casa Municipal de Cultura Raúl Otero Reiche
 Gratuita
 RECORRIDO TURÍSTICO
 Un paseo por el Corazón de Santa Cruz
@@ -156,10 +135,7 @@ Enlaces encontrados:
 - Gratuita EXPOSICIÓN DE ARTE Exposición Permanente: Susurros Libertarios 200 años siempre libres 1 de junio — 31 de diciembre Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/444c5512-be7b-40f6-a57b-212b60721fea
 - Gratuita EXPOSICIÓN DE ARTE Exposición: Capricho Brilloso 5 de diciembre — 31 de diciembre Museo de Arte Contemporáneo (MAC) | https://culturayturismo.gmsantacruz.gob.bo/eventos/6585223c-37e9-4f20-863d-663ffe3bc0e2
 - Gratuita EXPOSICIÓN DE ARTE Exposición: RESCATE TIPOGRAFICO 5 de diciembre — 31 de diciembre Museo de Arte Contemporáneo (MAC) | https://culturayturismo.gmsantacruz.gob.bo/eventos/ee4148fc-d509-4ded-8186-1f09614eac72
-- Gratuita EVENTO Ruta de Vino en Vino Francisco Roig Justiniano 18 de diciembre, 17:00 Museo de Arte Contemporáneo (MAC) | https://culturayturismo.gmsantacruz.gob.bo/eventos/12508f96-b7fc-4676-a79f-df4669388e95
-- Pagada DANZA Interfaces ´26 “Lo que dejamos, lo que llevamos” – Muestra Anual de Danza Diego Jorge Guantay 18 de diciembre, 19:00 Teatro Villa 1ro de Mayo | https://culturayturismo.gmsantacruz.gob.bo/eventos/c1dbfe34-7350-4313-b987-a52ab6f46c73
-- Gratuita MÚSICA Recital "Es Navidad" 18 de diciembre, 19:00 Museo de la Ciudad Altillo Beni | https://culturayturismo.gmsantacruz.gob.bo/eventos/a2c15d83-545e-4f2e-8c08-af1af7785ec5
-- Pagada CONCIERTO Concierto Estudiantil NOTARTE 18 de diciembre, 19:00 Teatro Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/bb7a02d9-c1ae-426c-9647-c3ed8f382ebc
+- Pagada DANZA Interfaces ´26 “Lo que dejamos, lo que llevamos” – Muestra Anual de Danza Diego Jorge Guantay 19 de diciembre, 19:00 Teatro Villa 1ro de Mayo | https://culturayturismo.gmsantacruz.gob.bo/eventos/c1dbfe34-7350-4313-b987-a52ab6f46c73
 - Gratuita RECORRIDO TURÍSTICO Un paseo por el Corazón de Santa Cruz 19 de diciembre, 16:30 Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/22979386-83ad-4e89-8270-08bcdf2d31e2
 - Pagada DANZA Noche Árabe, la arabización. Galem Academia de Danzas Árabes 19 de diciembre, 19:00 Teatro Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/30851c35-830a-4546-b8c5-a1641e499266
 - Pagada TEATRO Obra de Teatro: La Preferida Zeus Producciones 20 de diciembre, 19:30 Teatro Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/49709a2b-037b-4e39-a215-1437824665e7
@@ -176,10 +152,7 @@ Textos de imágenes:
 - Exposición Permanente: Susurros Libertarios 200 años siempre libres
 - Exposición: Capricho Brilloso
 - Exposición: RESCATE TIPOGRAFICO
-- Ruta de Vino en Vino
 - Interfaces ´26 “Lo que dejamos, lo que llevamos” – Muestra Anual de Danza
-- Recital "Es Navidad"
-- Concierto Estudiantil
 - Un paseo por el Corazón de Santa Cruz
 - Noche Árabe, la arabización.
 - Obra de Teatro: La Preferida
