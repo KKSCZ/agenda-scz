@@ -1,29 +1,5 @@
 {
  "success": true,
- "data": [
-  {
-   "id": 89,
-   "fecha_evento": "2026-12-20T02:00:00.000Z",
-   "estado": "venta",
-   "codigo": "2PCQKD4",
-   "slug": "el-futuro-esta-duro-4",
-   "sala_id": 121,
-   "created_at": "2026-12-11T20:32:15.000Z",
-   "nombre": "EL FUTURO EST\u00c1 DURO",
-   "elenco": "SHOW DE MIER",
-   "descripcion": "<p>\u200b\u200b\ud83c\udfad\ud83d\udd25 Show de Mier: \"EL FUTURO EST\u00c1 DURO\"</p><p><br></p><p>\u200b\u00a1S\u00e9 parte de los primeros viajeros en el tiempo de nuestra nueva temporada! \ud83d\ude97\u26a1 Estrenamos \"EL FUTURO EST\u00c1 DURO\" con la sala encendida, energ\u00eda a mil y un espect\u00e1culo totalmente renovado con nuevos personajes que te har\u00e1n re\u00edr hasta cansarte. \ud83d\ude02\ud83d\ude4c</p><p><br></p><p>\u200b\u23f0 Hora del show: 21:00 hrs (puertas abiertas desde las 20:30 hrs).</p><p>\u200b\ud83d\udccd Ubicaci\u00f3n: Multiteatro - Show de Mier (Santa Cruz de la Sierra).</p><p>\u200b\ud83d\udcb0 Tarifa: Desde 130 Bs por persona.</p><p>\u200b\ud83c\udf54 Experiencia en sala: Servicio completo de picadas, platos y cocteler\u00eda, directo a tu mesa.</p><p>\u200b\u26a0\ufe0f Cupos limitados (300 sillas por funci\u00f3n). Eleg\u00ed tus asientos en el mapa y recib\u00ed tus entradas digitales al instante. \ud83c\udf9f\ufe0f\u2728</p>",
-   "ciudad": "Santa Cruz",
-   "imagen": "eventos/imagen-1796164350421-938921950.jpg",
-   "imagen_cartelera": "cartelera/cartelera-1796165139141-540826287.jpg",
-   "etiqueta": "rosa",
-   "sala_nombre": "MULTITEATRO",
-   "total_categorias": 3,
-   "precio_minimo": "130.00",
-   "precio_maximo": "150.00",
-   "fecha_evento_texto": "SABADO/19/DICIEMBRE/2026",
-   "hora_evento_texto": "21:00",
-   "fecha_evento_texto_larga": "s\u00e1bado, 19 de diciembre de 2026"
-  }
- ],
- "total": 1
+ "data": [],
+ "total": 0
 }
