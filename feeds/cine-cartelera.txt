@@ -43,24 +43,6 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-La Nueva Focker
-Género:
- Comedia
-Duración:
- 105 minutos
-Clasificación:
- 12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
-Dune: Parte 3
-Género:
- Acción
-Duración:
- 166 minutos
-Clasificación:
- 12 Años
-Director: Denis Villeneuve
-Actores: Isaach De Bankolé, Robert Pattinson, Timot...
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -70,15 +52,15 @@ Clasificación:
  12 Años
 Director: Anthony Russo,Joe Russo
 Actores: 
-Hechizo: Bienvenidos A Hexe
+Dune: Parte 3
 Género:
- Animado
+ Acción
 Duración:
- 109 minutos
+ 166 minutos
 Clasificación:
- 7 Años
-Director: Jason Hand, Fawn Veerasunthorn
-Actores: Tracey Ullman, Walton Goggins, Hailee Stei...
+ 12 Años
+Director: Denis Villeneuve
+Actores: Isaach De Bankolé, Robert Pattinson, Timot...
  ver más estrenos + 
 Los Juegos Del Hambre: Amanecer En La Cosecha
 La Nueva Focker
@@ -138,54 +120,54 @@ Tarija
 (Tarija) 
  CERRAR 
 Cartelera de Cine
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
-una amistad gigante
-Género: Aventura
-Duración: 103 minutos
-Estreno: 
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-los juegos del hambre: amanecer en la cosecha
-Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
 yo soy rocky
 Género: Drama
 Duración: 128 minutos
 Estreno: 12 Nov 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
-Estreno: 26 Nov 2026
-godzilla minus zero
-Género: Acción
-Duración: 135 minutos
-Estreno: 5 Nov 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
 el gato con sombrero
 Género: Animado
 Duración: 91 minutos
 Estreno: 5 Nov 2026
+el vientre del diablo
+Género: Terror
+Duración: 80 minutos
+Estreno: 26 Nov 2026
+una amistad gigante
+Género: Aventura
+Duración: 103 minutos
+Estreno: 
+godzilla minus zero
+Género: Acción
+Duración: 135 minutos
+Estreno: 5 Nov 2026
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+hechizo: bienvenidos a hexe
+Género: Animado
+Duración: 109 minutos
+Estreno: 26 Nov 2026
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
+dune: parte 3
+Género: Acción
+Duración: 166 minutos
+Estreno: 16 Dic 2026
  Previous 
  Next 
  películas   
@@ -193,24 +175,24 @@ Estreno: 5 Nov 2026
  Próximos Estrenos 
  Buscar 
 recomendados
-Los Juegos Del Hambre: Amanecer En La Cosecha
-Género:
- Acción
-Duración:
- 150 minutos
-Clasificación:
- 12 Años
-Director: Francis Lawrence
-Actores: Joseph Zada, Mckenna Grace, Glenn Close
-Spider Man: Un Nuevo Dia
+Avengers: Doomsday
 Género:
  Ciencia Ficción
 Duración:
- 145 minutos
+ 150 MIN
 Clasificación:
  12 Años
-Director: Destin Daniel Cretton
-Actores: Tramell Tillman
+Director: Anthony Russo,Joe Russo
+Actores: 
+Dune: Parte 3
+Género:
+ Acción
+Duración:
+ 166 minutos
+Clasificación:
+ 12 Años
+Director: Denis Villeneuve
+Actores: Isaach De Bankolé, Robert Pattinson, Timot...
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
