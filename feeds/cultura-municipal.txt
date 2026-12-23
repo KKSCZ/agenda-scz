@@ -1,5 +1,6 @@
 Fuente: https://culturayturismo.gmsantacruz.gob.bo/eventos (abierta con navegador)
 
+Secretaría Municipal de Cultura y Turismo
 Eventos
 Lugares
 Notas
@@ -23,7 +24,7 @@ GratuitoPagadoAporte voluntarioInvitaciónInscripción previa
 TIPO DE PÚBLICO
 Todo públicoPúblico familiarNiñosJóvenesAdultosAdultos mayores
 
-10 eventos encontradas
+8 eventos encontradas
 
 Diciembre
 Gratuita
@@ -51,14 +52,6 @@ EXPOSICIÓN DE ARTE
 Exposición: RESCATE TIPOGRAFICO
 5 de diciembre — 31 de diciembre
 Museo de Arte Contemporáneo (MAC)
-Pagada
-DANZA
-GALA APASIONARTE
-
-Escuela Apasionarte
-
-22 de diciembre, 17:30
-Teatro Casa Municipal de Cultura Raúl Otero Reiche
 Gratuita
 RECORRIDOS PATRIMONIALES
 EL ESTILO ECLÉCTICO Y EL ART NOVEAU
@@ -83,17 +76,9 @@ Art Program Bolivia
 
 30 de diciembre, 19:00
 Teatro Casa Municipal de Cultura Raúl Otero Reiche
-Previa coordinación
-Diciembre
-Gratuita
-RECORRIDO TURÍSTICO
-Explorando el Jardín Botánico Un encuentro con la naturaleza y la riqueza natural de Santa Cruz.
-22 de diciembre, 09:00
-Jardín Botánico Municipal- Km 8 Carretera a Cotoca
-Previa coordinación
 
 Enlaces encontrados:
-- (sin texto) | https://culturayturismo.gmsantacruz.gob.bo/
+- Secretaría Municipal de Cultura y Turismo | https://culturayturismo.gmsantacruz.gob.bo/
 - Lugares | https://culturayturismo.gmsantacruz.gob.bo/lugares
 - Notas | https://culturayturismo.gmsantacruz.gob.bo/articulos
 - Bibliotecas | https://culturayturismo.gmsantacruz.gob.bo/bibliotecas
@@ -106,11 +91,9 @@ Enlaces encontrados:
 - Gratuita EXPOSICIÓN DE ARTE Exposición Permanente: Susurros Libertarios 200 años siempre libres 1 de junio — 31 de diciembre Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/444c5512-be7b-40f6-a57b-212b60721fea
 - Gratuita EXPOSICIÓN DE ARTE Exposición: Capricho Brilloso 5 de diciembre — 31 de diciembre Museo de Arte Contemporáneo (MAC) | https://culturayturismo.gmsantacruz.gob.bo/eventos/6585223c-37e9-4f20-863d-663ffe3bc0e2
 - Gratuita EXPOSICIÓN DE ARTE Exposición: RESCATE TIPOGRAFICO 5 de diciembre — 31 de diciembre Museo de Arte Contemporáneo (MAC) | https://culturayturismo.gmsantacruz.gob.bo/eventos/ee4148fc-d509-4ded-8186-1f09614eac72
-- Pagada DANZA GALA APASIONARTE Escuela Apasionarte 22 de diciembre, 17:30 Teatro Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/a73a7475-e7f4-4ea5-9ae0-7cb2800e6228
 - Gratuita RECORRIDOS PATRIMONIALES EL ESTILO ECLÉCTICO Y EL ART NOVEAU Mario Arrien 26 de diciembre, 17:00 Museo de la Ciudad Altillo Beni | https://culturayturismo.gmsantacruz.gob.bo/eventos/e207af16-aedb-4b13-94a3-b7d784adb7bc
 - Pagada TEATRO EL TRAJE NUEVO DEL EMPERADOR Ditirambo 27 de diciembre, 16:00 Teatro Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/8f3fa61f-599c-4adf-8fe3-d9e7f54fb60c
 - Aporte voluntario MÚSICA Musical Los Aristogatos Art Program Bolivia 30 de diciembre, 19:00 Teatro Casa Municipal de Cultura Raúl Otero Reiche | https://culturayturismo.gmsantacruz.gob.bo/eventos/43e95731-0bb7-4bdf-9231-eb92014a9691
-- Gratuita RECORRIDO TURÍSTICO Explorando el Jardín Botánico Un encuentro con la naturaleza y la riqueza natural de Santa Cruz. 22 de diciembre, 09:00 Jardín Botánico Municipal- Km 8 Carretera a Cotoca Previa coordinación | https://culturayturismo.gmsantacruz.gob.bo/eventos/1a01e6ba-790e-4bb4-b8be-6bf2a33373f5
 
 Textos de imágenes:
 - Gobierno Autónomo Municipal de Santa Cruz de la Sierra
@@ -119,9 +102,7 @@ Textos de imágenes:
 - Exposición Permanente: Susurros Libertarios 200 años siempre libres
 - Exposición: Capricho Brilloso
 - Exposición: RESCATE TIPOGRAFICO
-- GALA APASIONARTE
 - EL ESTILO ECLÉCTICO Y EL ART NOVEAU
 - EL TRAJE NUEVO DEL EMPERADOR
 - Musical Los Aristogatos
-- Explorando el Jardín Botánico                                                                                                                                                                                                                                                           Un encuentro con la naturaleza y la riqueza natural de Santa Cruz.
 - Gobierno Autónomo Municipal de Santa Cruz de la Sierra
