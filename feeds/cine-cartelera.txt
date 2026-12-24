@@ -43,15 +43,6 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-Avengers: Doomsday
-Género:
- Ciencia Ficción
-Duración:
- 150 MIN
-Clasificación:
- 12 Años
-Director: Anthony Russo,Joe Russo
-Actores: 
 Dune: Parte 3
 Género:
  Acción
@@ -61,6 +52,15 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ 150 MIN
+Clasificación:
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
  ver más estrenos + 
 Los Juegos Del Hambre: Amanecer En La Cosecha
 Avengers: Doomsday
@@ -76,15 +76,6 @@ Clasificación:
  7 Años
 Fecha de estreno:
  31 de Diciembre de 2026
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 29 de Diciembre de 2026
 Angry Birds 3: La película
 Género:
  Animado
@@ -94,6 +85,15 @@ Clasificación:
  12 Años
 Fecha de estreno:
  7 de Enero de 2027
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 29 de Diciembre de 2026
  ver más estrenos + 
 Elige la película
 avengers: doomsday
@@ -109,96 +109,96 @@ ratoncitos en apuros
 spider man: un nuevo dia
  CERRAR 
 Cartelera de Cine
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
 la nueva focker
 Género: Comedia
 Duración: 105 minutos
-Estreno: 26 Nov 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-bts world tour ‘arirang’ in jakarta: live viewing
-Género: Musical
-Duración: 195 minutos
-Estreno: 29 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
-Estreno: 26 Nov 2026
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
 Estreno: 26 Nov 2026
 el gato con sombrero
 Género: Animado
 Duración: 91 minutos
 Estreno: 5 Nov 2026
-los juegos del hambre: amanecer en la cosecha
+hechizo: bienvenidos a hexe
+Género: Animado
+Duración: 109 minutos
+Estreno: 26 Nov 2026
+el vientre del diablo
+Género: Terror
+Duración: 80 minutos
+Estreno: 26 Nov 2026
+dune: parte 3
 Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
+Duración: 166 minutos
+Estreno: 16 Dic 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+bts world tour ‘arirang’ in jakarta: live viewing
+Género: Musical
+Duración: 195 minutos
+Estreno: 29 Dic 2026
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
  Previous 
  Next 
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
 la nueva focker
 Género: Comedia
 Duración: 105 minutos
-Estreno: 26 Nov 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-bts world tour ‘arirang’ in jakarta: live viewing
-Género: Musical
-Duración: 195 minutos
-Estreno: 29 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-el vientre del diablo
-Género: Terror
-Duración: 80 minutos
-Estreno: 26 Nov 2026
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
 Estreno: 26 Nov 2026
 el gato con sombrero
 Género: Animado
 Duración: 91 minutos
 Estreno: 5 Nov 2026
-los juegos del hambre: amanecer en la cosecha
+hechizo: bienvenidos a hexe
+Género: Animado
+Duración: 109 minutos
+Estreno: 26 Nov 2026
+el vientre del diablo
+Género: Terror
+Duración: 80 minutos
+Estreno: 26 Nov 2026
+dune: parte 3
 Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
+Duración: 166 minutos
+Estreno: 16 Dic 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+bts world tour ‘arirang’ in jakarta: live viewing
+Género: Musical
+Duración: 195 minutos
+Estreno: 29 Dic 2026
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
  Previous 
  Next 
  películas   
@@ -222,24 +222,24 @@ Tarija
  Próximos Estrenos 
  Buscar 
 recomendados
-Dune: Parte 3
+Los Juegos Del Hambre: Amanecer En La Cosecha
 Género:
  Acción
 Duración:
- 166 minutos
+ 150 minutos
 Clasificación:
  12 Años
-Director: Denis Villeneuve
-Actores: Isaach De Bankolé, Robert Pattinson, Timot...
-La Nueva Focker
+Director: Francis Lawrence
+Actores: Joseph Zada, Mckenna Grace, Glenn Close
+Avengers: Doomsday
 Género:
- Comedia
+ Ciencia Ficción
 Duración:
- 105 minutos
+ 150 MIN
 Clasificación:
  12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
+Director: Anthony Russo,Joe Russo
+Actores: 
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
