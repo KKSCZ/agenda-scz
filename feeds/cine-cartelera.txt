@@ -43,15 +43,6 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-Avengers: Doomsday
-Género:
- Ciencia Ficción
-Duración:
- 150 MIN
-Clasificación:
- 12 Años
-Director: Anthony Russo,Joe Russo
-Actores: 
 Dune: Parte 3
 Género:
  Acción
@@ -61,21 +52,21 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ 150 MIN
+Clasificación:
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
  ver más estrenos + 
 Avengers: Doomsday
 Spider Man: Un Nuevo Dia
 La Nueva Focker
 El Gato Con Sombrero
  ver más trailers + 
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Fecha de estreno:
- 29 de Diciembre de 2026
 Angry Birds 3: La película
 Género:
  Animado
@@ -94,6 +85,15 @@ Clasificación:
  7 Años
 Fecha de estreno:
  31 de Diciembre de 2026
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 29 de Diciembre de 2026
  ver más estrenos + 
 Elige la película
 avengers: doomsday
@@ -107,14 +107,18 @@ ratoncitos en apuros
 spider man: un nuevo dia
  CERRAR 
 Cartelera de Cine
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
 spider man: un nuevo dia
 Género: Ciencia Ficción
 Duración: 145 minutos
 Estreno: 30 Jul 2026
-el gato con sombrero
+hechizo: bienvenidos a hexe
 Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
+Duración: 109 minutos
+Estreno: 26 Nov 2026
 bts world tour ‘arirang’ in jakarta: live viewing
 Género: Musical
 Duración: 195 minutos
@@ -123,36 +127,36 @@ la nueva focker
 Género: Comedia
 Duración: 105 minutos
 Estreno: 26 Nov 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
 dune: parte 3
 Género: Acción
 Duración: 166 minutos
 Estreno: 16 Dic 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
  Previous 
  Next 
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
 spider man: un nuevo dia
 Género: Ciencia Ficción
 Duración: 145 minutos
 Estreno: 30 Jul 2026
-el gato con sombrero
+hechizo: bienvenidos a hexe
 Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
+Duración: 109 minutos
+Estreno: 26 Nov 2026
 bts world tour ‘arirang’ in jakarta: live viewing
 Género: Musical
 Duración: 195 minutos
@@ -161,26 +165,22 @@ la nueva focker
 Género: Comedia
 Duración: 105 minutos
 Estreno: 26 Nov 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
 dune: parte 3
 Género: Acción
 Duración: 166 minutos
 Estreno: 16 Dic 2026
-hechizo: bienvenidos a hexe
-Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
  Previous 
  Next 
  películas   
@@ -204,15 +204,6 @@ Tarija
  Próximos Estrenos 
  Buscar 
 recomendados
-Spider Man: Un Nuevo Dia
-Género:
- Ciencia Ficción
-Duración:
- 145 minutos
-Clasificación:
- 12 Años
-Director: Destin Daniel Cretton
-Actores: Tramell Tillman
 La Nueva Focker
 Género:
  Comedia
@@ -222,6 +213,15 @@ Clasificación:
  12 Años
 Director: John Hamburg
 Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
+Spider Man: Un Nuevo Dia
+Género:
+ Ciencia Ficción
+Duración:
+ 145 minutos
+Clasificación:
+ 12 Años
+Director: Destin Daniel Cretton
+Actores: Tramell Tillman
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
@@ -236,24 +236,6 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Director: Jake Kasdan
-Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Director: 
-Actores: BTS
 Angry Birds 3: La película
 Género:
  Animado
@@ -263,6 +245,24 @@ Clasificación:
  12 Años
 Director: John Rice 
 Actores: Jason Sudeikis, Emma Myers
+BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
+Género:
+ Musical
+Duración:
+ 195 minutos
+Clasificación:
+ 12 Años
+Director: 
+Actores: BTS
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Jake Kasdan
+Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
  Previous 
  Next 
  ver más estrenos + 
