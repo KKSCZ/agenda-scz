@@ -43,39 +43,12 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
-Dune: Parte 3
-Género:
- Acción
-Duración:
- 166 minutos
-Clasificación:
- 12 Años
-Director: Denis Villeneuve
-Actores: Isaach De Bankolé, Robert Pattinson, Timot...
-Avengers: Doomsday
-Género:
- Ciencia Ficción
-Duración:
- 150 MIN
-Clasificación:
- 12 Años
-Director: Anthony Russo,Joe Russo
-Actores: 
  ver más estrenos + 
 Avengers: Doomsday
 Spider Man: Un Nuevo Dia
 La Nueva Focker
 El Gato Con Sombrero
  ver más trailers + 
-Angry Birds 3: La película
-Género:
- Animado
-Duración:
- 98 MIN
-Clasificación:
- 12 Años
-Fecha de estreno:
- 7 de Enero de 2027
 Jumanji: En el Mundo Real
 Género:
  Aventura
@@ -94,6 +67,15 @@ Clasificación:
  12 Años
 Fecha de estreno:
  29 de Diciembre de 2026
+Angry Birds 3: La película
+Género:
+ Animado
+Duración:
+ 98 MIN
+Clasificación:
+ 12 Años
+Fecha de estreno:
+ 7 de Enero de 2027
  ver más estrenos + 
 Elige la película
 avengers: doomsday
@@ -107,6 +89,30 @@ ratoncitos en apuros
 spider man: un nuevo dia
  CERRAR 
 Cartelera de Cine
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+dune: parte 3
+Género: Acción
+Duración: 166 minutos
+Estreno: 16 Dic 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
+bts world tour ‘arirang’ in jakarta: live viewing
+Género: Musical
+Duración: 195 minutos
+Estreno: 29 Dic 2026
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
+Estreno: 26 Nov 2026
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
@@ -119,32 +125,32 @@ hechizo: bienvenidos a hexe
 Género: Animado
 Duración: 109 minutos
 Estreno: 26 Nov 2026
-bts world tour ‘arirang’ in jakarta: live viewing
-Género: Musical
-Duración: 195 minutos
-Estreno: 29 Dic 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
  Previous 
  Next 
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+dune: parte 3
+Género: Acción
+Duración: 166 minutos
+Estreno: 16 Dic 2026
+el gato con sombrero
+Género: Animado
+Duración: 91 minutos
+Estreno: 5 Nov 2026
+bts world tour ‘arirang’ in jakarta: live viewing
+Género: Musical
+Duración: 195 minutos
+Estreno: 29 Dic 2026
+la nueva focker
+Género: Comedia
+Duración: 105 minutos
+Estreno: 26 Nov 2026
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
@@ -157,30 +163,6 @@ hechizo: bienvenidos a hexe
 Género: Animado
 Duración: 109 minutos
 Estreno: 26 Nov 2026
-bts world tour ‘arirang’ in jakarta: live viewing
-Género: Musical
-Duración: 195 minutos
-Estreno: 29 Dic 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-el gato con sombrero
-Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
  Previous 
  Next 
  películas   
@@ -204,15 +186,6 @@ Tarija
  Próximos Estrenos 
  Buscar 
 recomendados
-La Nueva Focker
-Género:
- Comedia
-Duración:
- 105 minutos
-Clasificación:
- 12 Años
-Director: John Hamburg
-Actores: Ben Stiller, Skyler Gisondo, Beanie Feldst...
 Spider Man: Un Nuevo Dia
 Género:
  Ciencia Ficción
@@ -222,6 +195,15 @@ Clasificación:
  12 Años
 Director: Destin Daniel Cretton
 Actores: Tramell Tillman
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ 150 MIN
+Clasificación:
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
@@ -236,15 +218,6 @@ Disney presenta el live action de 'Moana' con Dwayne Johnson como Maui
 Estrenos 2026 - JUN 3 / 2026
  'Backrooms' se convierte en un fenómeno en taquilla dirigido por un joven youtuber 
 próximos estrenos
-Angry Birds 3: La película
-Género:
- Animado
-Duración:
- 98 MIN
-Clasificación:
- 12 Años
-Director: John Rice 
-Actores: Jason Sudeikis, Emma Myers
 BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
 Género:
  Musical
@@ -254,6 +227,15 @@ Clasificación:
  12 Años
 Director: 
 Actores: BTS
+Angry Birds 3: La película
+Género:
+ Animado
+Duración:
+ 98 MIN
+Clasificación:
+ 12 Años
+Director: John Rice 
+Actores: Jason Sudeikis, Emma Myers
 Jumanji: En el Mundo Real
 Género:
  Aventura
