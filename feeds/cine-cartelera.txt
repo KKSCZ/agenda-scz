@@ -52,6 +52,24 @@ Clasificación:
  12 Años
 Director: Denis Villeneuve
 Actores: Isaach De Bankolé, Robert Pattinson, Timot...
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Jake Kasdan
+Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ 150 MIN
+Clasificación:
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
 Sanguine: Sangre Maldita
 Género:
  Ciencia Ficción
@@ -61,24 +79,6 @@ Clasificación:
  12 Años
 Director: Marion Le Corroller
 Actores: Mara Taquin, Karim Viard, Sam Outalbali
-BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
-Género:
- Musical
-Duración:
- 195 minutos
-Clasificación:
- 12 Años
-Director: 
-Actores: BTS
-Hechizo: Bienvenidos A Hexe
-Género:
- Animado
-Duración:
- 109 minutos
-Clasificación:
- 7 Años
-Director: Jason Hand, Fawn Veerasunthorn
-Actores: Tracey Ullman, Walton Goggins, Hailee Stei...
  ver más estrenos + 
 El Diablo Sabe Tu Nombre
 Los Juegos Del Hambre: Amanecer En La Cosecha
@@ -110,30 +110,30 @@ sanguine: sangre maldita
 spider man: un nuevo dia
  CERRAR 
 Cartelera de Cine
-hechizo: bienvenidos a hexe
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+el gato con sombrero
 Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
+Duración: 91 minutos
+Estreno: 5 Nov 2026
 el diablo sabe tu nombre
 Género: Terror
 Duración: 100 minutos
 Estreno: 31 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
 Estreno: 3 Dic 2026
+sanguine: sangre maldita
+Género: Ciencia Ficción
+Duración: 101 MIN
+Estreno: 31 Dic 2026
 los juegos del hambre: amanecer en la cosecha
 Género: Acción
 Duración: 150 minutos
@@ -142,48 +142,48 @@ dune: parte 3
 Género: Acción
 Duración: 166 minutos
 Estreno: 16 Dic 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
 la nueva focker
 Género: Comedia
 Duración: 105 minutos
 Estreno: 26 Nov 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-sanguine: sangre maldita
+avengers: doomsday
 Género: Ciencia Ficción
-Duración: 101 MIN
-Estreno: 31 Dic 2026
-el gato con sombrero
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+hechizo: bienvenidos a hexe
 Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
+Duración: 109 minutos
+Estreno: 26 Nov 2026
  Previous 
  Next 
-hechizo: bienvenidos a hexe
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+el gato con sombrero
 Género: Animado
-Duración: 109 minutos
-Estreno: 26 Nov 2026
-spider man: un nuevo dia
-Género: Ciencia Ficción
-Duración: 145 minutos
-Estreno: 30 Jul 2026
-ebenezer
-Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
+Duración: 91 minutos
+Estreno: 5 Nov 2026
 el diablo sabe tu nombre
 Género: Terror
 Duración: 100 minutos
 Estreno: 31 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
 ratoncitos en apuros
 Género: Comedia
 Duración: 80 minutos
 Estreno: 3 Dic 2026
+sanguine: sangre maldita
+Género: Ciencia Ficción
+Duración: 101 MIN
+Estreno: 31 Dic 2026
 los juegos del hambre: amanecer en la cosecha
 Género: Acción
 Duración: 150 minutos
@@ -192,22 +192,22 @@ dune: parte 3
 Género: Acción
 Duración: 166 minutos
 Estreno: 16 Dic 2026
+spider man: un nuevo dia
+Género: Ciencia Ficción
+Duración: 145 minutos
+Estreno: 30 Jul 2026
 la nueva focker
 Género: Comedia
 Duración: 105 minutos
 Estreno: 26 Nov 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-sanguine: sangre maldita
+avengers: doomsday
 Género: Ciencia Ficción
-Duración: 101 MIN
-Estreno: 31 Dic 2026
-el gato con sombrero
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+hechizo: bienvenidos a hexe
 Género: Animado
-Duración: 91 minutos
-Estreno: 5 Nov 2026
+Duración: 109 minutos
+Estreno: 26 Nov 2026
  Previous 
  Next 
  películas   
@@ -231,15 +231,6 @@ Tarija
  Próximos Estrenos 
  Buscar 
 recomendados
-Jumanji: En el Mundo Real
-Género:
- Aventura
-Duración:
- 126 minutos
-Clasificación:
- 7 Años
-Director: Jake Kasdan
-Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
 Avengers: Doomsday
 Género:
  Ciencia Ficción
@@ -249,6 +240,15 @@ Clasificación:
  12 Años
 Director: Anthony Russo,Joe Russo
 Actores: 
+Jumanji: En el Mundo Real
+Género:
+ Aventura
+Duración:
+ 126 minutos
+Clasificación:
+ 7 Años
+Director: Jake Kasdan
+Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
