@@ -43,6 +43,15 @@ Cine
  ESTRENOS 
  TRAILERS 
  PRÓXIMOS ESTRENOS 
+Dune: Parte 3
+Género:
+ Acción
+Duración:
+ 166 minutos
+Clasificación:
+ 12 Años
+Director: Denis Villeneuve
+Actores: Isaach De Bankolé, Robert Pattinson, Timot...
 BTS World Tour ‘Arirang’ In Jakarta: Live Viewing
 Género:
  Musical
@@ -52,24 +61,15 @@ Clasificación:
  12 Años
 Director: 
 Actores: BTS
-Jumanji: En el Mundo Real
+Avengers: Doomsday
 Género:
- Aventura
+ Ciencia Ficción
 Duración:
- 126 minutos
+ 150 MIN
 Clasificación:
- 7 Años
-Director: Jake Kasdan
-Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
-Hechizo: Bienvenidos A Hexe
-Género:
- Animado
-Duración:
- 109 minutos
-Clasificación:
- 7 Años
-Director: Jason Hand, Fawn Veerasunthorn
-Actores: Tracey Ullman, Walton Goggins, Hailee Stei...
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
 Sanguine: Sangre Maldita
 Género:
  Ciencia Ficción
@@ -110,18 +110,46 @@ sanguine: sangre maldita
 spider man: un nuevo dia
  CERRAR 
 Cartelera de Cine
-sanguine: sangre maldita
-Género: Ciencia Ficción
-Duración: 101 MIN
+el diablo sabe tu nombre
+Género: Terror
+Duración: 100 minutos
 Estreno: 31 Dic 2026
-ebenezer
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+la nueva focker
 Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
 spider man: un nuevo dia
 Género: Ciencia Ficción
 Duración: 145 minutos
 Estreno: 30 Jul 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
+dune: parte 3
+Género: Acción
+Duración: 166 minutos
+Estreno: 16 Dic 2026
+sanguine: sangre maldita
+Género: Ciencia Ficción
+Duración: 101 MIN
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
 hechizo: bienvenidos a hexe
 Género: Animado
 Duración: 109 minutos
@@ -130,48 +158,48 @@ el gato con sombrero
 Género: Animado
 Duración: 91 minutos
 Estreno: 5 Nov 2026
-el diablo sabe tu nombre
-Género: Terror
-Duración: 100 minutos
-Estreno: 31 Dic 2026
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
-los juegos del hambre: amanecer en la cosecha
-Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
  Previous 
  Next 
-sanguine: sangre maldita
-Género: Ciencia Ficción
-Duración: 101 MIN
+el diablo sabe tu nombre
+Género: Terror
+Duración: 100 minutos
 Estreno: 31 Dic 2026
-ebenezer
+jumanji: en el mundo real
+Género: Aventura
+Duración: 126 minutos
+Estreno: 31 Dic 2026
+la nueva focker
 Género: Comedia
-Duración: 115 minutos
-Estreno: 12 Nov 2026
+Duración: 105 minutos
+Estreno: 26 Nov 2026
+los juegos del hambre: amanecer en la cosecha
+Género: Acción
+Duración: 150 minutos
+Estreno: 19 Nov 2026
 spider man: un nuevo dia
 Género: Ciencia Ficción
 Duración: 145 minutos
 Estreno: 30 Jul 2026
+ebenezer
+Género: Comedia
+Duración: 115 minutos
+Estreno: 12 Nov 2026
+dune: parte 3
+Género: Acción
+Duración: 166 minutos
+Estreno: 16 Dic 2026
+sanguine: sangre maldita
+Género: Ciencia Ficción
+Duración: 101 MIN
+Estreno: 31 Dic 2026
+avengers: doomsday
+Género: Ciencia Ficción
+Duración: 150 MIN
+Estreno: 16 Dic 2026
+ratoncitos en apuros
+Género: Comedia
+Duración: 80 minutos
+Estreno: 3 Dic 2026
 hechizo: bienvenidos a hexe
 Género: Animado
 Duración: 109 minutos
@@ -180,34 +208,6 @@ el gato con sombrero
 Género: Animado
 Duración: 91 minutos
 Estreno: 5 Nov 2026
-el diablo sabe tu nombre
-Género: Terror
-Duración: 100 minutos
-Estreno: 31 Dic 2026
-ratoncitos en apuros
-Género: Comedia
-Duración: 80 minutos
-Estreno: 3 Dic 2026
-jumanji: en el mundo real
-Género: Aventura
-Duración: 126 minutos
-Estreno: 31 Dic 2026
-avengers: doomsday
-Género: Ciencia Ficción
-Duración: 150 MIN
-Estreno: 16 Dic 2026
-la nueva focker
-Género: Comedia
-Duración: 105 minutos
-Estreno: 26 Nov 2026
-dune: parte 3
-Género: Acción
-Duración: 166 minutos
-Estreno: 16 Dic 2026
-los juegos del hambre: amanecer en la cosecha
-Género: Acción
-Duración: 150 minutos
-Estreno: 19 Nov 2026
  Previous 
  Next 
  películas   
@@ -231,6 +231,15 @@ Tarija
  Próximos Estrenos 
  Buscar 
 recomendados
+Avengers: Doomsday
+Género:
+ Ciencia Ficción
+Duración:
+ 150 MIN
+Clasificación:
+ 12 Años
+Director: Anthony Russo,Joe Russo
+Actores: 
 Jumanji: En el Mundo Real
 Género:
  Aventura
@@ -240,15 +249,6 @@ Clasificación:
  7 Años
 Director: Jake Kasdan
 Actores: Jack Black, Kevin Hart, Dwayne Johnson, Ka...
-Dune: Parte 3
-Género:
- Acción
-Duración:
- 166 minutos
-Clasificación:
- 12 Años
-Director: Denis Villeneuve
-Actores: Isaach De Bankolé, Robert Pattinson, Timot...
 noticias
 Despedidas - OCT 13 / 2026
 Bryan Cranston, se mostró profundamente dolido por la muerte de RJ Mitte 
